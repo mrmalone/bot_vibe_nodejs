@@ -1,0 +1,33 @@
+{
+	"enableStatusBarItem": true,
+	"enableQuickPick": true,
+	"uploadOnSave": true,
+	"autoDelete": true,
+	"checkGitignore": false,
+	"activeTargets": [
+		"My SFTP"
+	],
+	"concurrency": 5,
+	"ignore": [
+		".git/**/*",
+		".vscode/**/*"
+	],
+	"include": [],
+	"targets": [
+		{
+			"name": "My SFTP",
+			"type": "sftp",
+			"host": "146.59.147.188",
+			"port": 22,
+			"user": "ubuntu",
+			"password": "bambambam!23",
+			"dir": "/opt/bot_discord_vibe",
+			"baseDir": "/opt/bot_discord_vibe",
+			"privateKey": null,
+			"passphrase": null,
+			"useAuthAgent": false,
+			"authAgentPath": null,
+			"keepaliveIntervalMs": 10000
+		}
+	]
+}
