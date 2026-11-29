@@ -68,7 +68,7 @@ async function notifyTicketClosed(client, ticketId) {
       { name: "Response time", value: responseText },
       { name: "Closed by", value: "<@" + ticket.resolved_by + ">" }
     )
-    .setFooter({ text: "Discord Tickets by TorBox" })
+    .setFooter({ text: "Discord Tickets by Vibe_Agent" })
     .setColor(0x5865F2)
     .setTimestamp();
 
