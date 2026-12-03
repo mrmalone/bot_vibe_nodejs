@@ -2,21 +2,21 @@
   "guild": {
     "id": "402953924614815745",
     "name": "Vibe Romania Roleplay",
-    "iconURL": "https://cdn.discordapp.com/icons/402953924614815745/2e5646ad54f5b92695a797cf85852a1e.webp",
+    "iconURL": "https://cdn.discordapp.com/icons/402953924614815745/a_484540be3df94ac5e9920a1fb25fd679.gif",
     "verificationLevel": 1,
     "explicitContentFilter": 2,
     "afkTimeout": 300,
     "afkChannelId": null
   },
-  "createdAt": "2026-11-26T00:00:33.236Z",
+  "createdAt": "2026-12-03T00:00:32.964Z",
   "roles": [
     {
-      "id": "1547320116944044032",
-      "name": "Membru",
-      "color": 16777215,
-      "hoist": true,
-      "position": 3,
-      "permissions": "274914692672",
+      "id": "1547319521562595348",
+      "name": "Tehnic",
+      "color": 0,
+      "hoist": false,
+      "position": 39,
+      "permissions": "8",
       "mentionable": false
     },
     {
@@ -38,21 +38,120 @@
       "mentionable": false
     },
     {
-      "id": "1552057545307324467",
-      "name": "Staff warn 1/3",
-      "color": 16777215,
-      "hoist": false,
-      "position": 6,
+      "id": "1547320085956403313",
+      "name": "Head Administrator",
+      "color": 16776960,
+      "hoist": true,
+      "position": 34,
+      "permissions": "1632623783750",
+      "mentionable": false
+    },
+    {
+      "id": "1547320087193583646",
+      "name": "Administrator",
+      "color": 65535,
+      "hoist": true,
+      "position": 33,
+      "permissions": "1632422457152",
+      "mentionable": false
+    },
+    {
+      "id": "1547320088364056576",
+      "name": "Head Moderator",
+      "color": 16416882,
+      "hoist": true,
+      "position": 32,
+      "permissions": "1632154021696",
+      "mentionable": false
+    },
+    {
+      "id": "1547320089856966836",
+      "name": "Moderator",
+      "color": 39026,
+      "hoist": true,
+      "position": 31,
+      "permissions": "274944085568",
+      "mentionable": false
+    },
+    {
+      "id": "1547320092293861506",
+      "name": "Helper",
+      "color": 32768,
+      "hoist": true,
+      "position": 30,
+      "permissions": "274935696960",
+      "mentionable": false
+    },
+    {
+      "id": "1547320093950869574",
+      "name": "Trial Helper",
+      "color": 65280,
+      "hoist": true,
+      "position": 29,
+      "permissions": "274935696960",
+      "mentionable": false
+    },
+    {
+      "id": "1547320096911786085",
+      "name": "Streamer",
+      "color": 16739179,
+      "hoist": true,
+      "position": 24,
       "permissions": "274914725440",
       "mentionable": false
     },
     {
-      "id": "1552053721628934214",
-      "name": "Mafie av. 2/2",
+      "id": "1547320099890004092",
+      "name": "Lider Politie",
+      "color": 255,
+      "hoist": true,
+      "position": 23,
+      "permissions": "515433156160",
+      "mentionable": false
+    },
+    {
+      "id": "1547320101643096134",
+      "name": "Politist",
+      "color": 255,
+      "hoist": true,
+      "position": 21,
+      "permissions": "274914725440",
+      "mentionable": false
+    },
+    {
+      "id": "1547320103723470991",
+      "name": "Lider Smurd",
+      "color": 8388736,
+      "hoist": true,
+      "position": 20,
+      "permissions": "515433156160",
+      "mentionable": false
+    },
+    {
+      "id": "1547320105019379792",
+      "name": "Medic",
+      "color": 8388736,
+      "hoist": true,
+      "position": 18,
+      "permissions": "274914725440",
+      "mentionable": false
+    },
+    {
+      "id": "1547320106718330982",
+      "name": "Sindicat",
+      "color": 0,
+      "hoist": true,
+      "position": 17,
+      "permissions": "515433156160",
+      "mentionable": false
+    },
+    {
+      "id": "1547320108706177107",
+      "name": "Lider Mafie",
       "color": 16777215,
       "hoist": false,
-      "position": 7,
-      "permissions": "274914725440",
+      "position": 16,
+      "permissions": "515433156160",
       "mentionable": false
     },
     {
@@ -61,6 +160,78 @@
       "color": 16777215,
       "hoist": false,
       "position": 14,
+      "permissions": "274914725440",
+      "mentionable": false
+    },
+    {
+      "id": "1547320111600500878",
+      "name": "Membru Organizatie",
+      "color": 16777215,
+      "hoist": false,
+      "position": 12,
+      "permissions": "274914725440",
+      "mentionable": false
+    },
+    {
+      "id": "1547320113798193223",
+      "name": "Pc checker",
+      "color": 5665690,
+      "hoist": true,
+      "position": 28,
+      "permissions": "274914725440",
+      "mentionable": false
+    },
+    {
+      "id": "1547320115811590204",
+      "name": "Domnisoara",
+      "color": 15834299,
+      "hoist": true,
+      "position": 26,
+      "permissions": "274914725440",
+      "mentionable": false
+    },
+    {
+      "id": "1547320116944044032",
+      "name": "Membru",
+      "color": 16777215,
+      "hoist": true,
+      "position": 3,
+      "permissions": "274914692672",
+      "mentionable": false
+    },
+    {
+      "id": "1552038849939513405",
+      "name": "Beta Tester",
+      "color": 8421376,
+      "hoist": true,
+      "position": 27,
+      "permissions": "274914725440",
+      "mentionable": false
+    },
+    {
+      "id": "1552042027884089344",
+      "name": "Co-Lider Politie",
+      "color": 255,
+      "hoist": true,
+      "position": 22,
+      "permissions": "274914725440",
+      "mentionable": false
+    },
+    {
+      "id": "1552042085023088761",
+      "name": "Co-Lider Smurd",
+      "color": 8388736,
+      "hoist": true,
+      "position": 19,
+      "permissions": "274914725440",
+      "mentionable": false
+    },
+    {
+      "id": "1552053110967504938",
+      "name": "Co-Lider Mafie",
+      "color": 16777215,
+      "hoist": false,
+      "position": 15,
       "permissions": "274914725440",
       "mentionable": false
     },
@@ -83,128 +254,11 @@
       "mentionable": false
     },
     {
-      "id": "1547320108706177107",
-      "name": "Lider Mafie",
-      "color": 16777215,
-      "hoist": false,
-      "position": 16,
-      "permissions": "515433156160",
-      "mentionable": false
-    },
-    {
-      "id": "1547320099890004092",
-      "name": "Lider Politie",
-      "color": 255,
-      "hoist": true,
-      "position": 23,
-      "permissions": "515433156160",
-      "mentionable": false
-    },
-    {
-      "id": "1552042027884089344",
-      "name": "Co-Lider Politie",
-      "color": 255,
-      "hoist": true,
-      "position": 22,
-      "permissions": "274914725440",
-      "mentionable": false
-    },
-    {
-      "id": "1567639381181989084",
-      "name": "Owner",
-      "color": 16736531,
-      "hoist": true,
-      "position": 37,
-      "permissions": "8866461766385663",
-      "mentionable": false
-    },
-    {
-      "id": "1547320111600500878",
-      "name": "Membru Organizatie",
-      "color": 16777215,
-      "hoist": false,
-      "position": 12,
-      "permissions": "274914725440",
-      "mentionable": false
-    },
-    {
-      "id": "1547320085956403313",
-      "name": "Head Administrator",
-      "color": 16776960,
-      "hoist": true,
-      "position": 34,
-      "permissions": "1632623783750",
-      "mentionable": false
-    },
-    {
-      "id": "1547320115811590204",
-      "name": "Domnisoara",
-      "color": 15834299,
-      "hoist": true,
-      "position": 26,
-      "permissions": "274914725440",
-      "mentionable": false
-    },
-    {
-      "id": "1547319521562595348",
-      "name": "Tehnic",
-      "color": 0,
-      "hoist": false,
-      "position": 39,
-      "permissions": "8",
-      "mentionable": false
-    },
-    {
-      "id": "1552057674630172704",
-      "name": "Staff warn 3/3",
-      "color": 16777215,
-      "hoist": false,
-      "position": 4,
-      "permissions": "274914725440",
-      "mentionable": false
-    },
-    {
-      "id": "1552038849939513405",
-      "name": "Beta Tester",
-      "color": 8421376,
-      "hoist": true,
-      "position": 27,
-      "permissions": "274914725440",
-      "mentionable": false
-    },
-    {
-      "id": "1552053674497417296",
-      "name": "Mafie av. 1/2",
-      "color": 16777215,
-      "hoist": false,
-      "position": 8,
-      "permissions": "274914725440",
-      "mentionable": false
-    },
-    {
-      "id": "1552057640790786149",
-      "name": "Staff warn 2/3",
-      "color": 16777215,
-      "hoist": false,
-      "position": 5,
-      "permissions": "274914725440",
-      "mentionable": false
-    },
-    {
       "id": "1552053571464331364",
       "name": "Mafie warn 2/3",
       "color": 16777215,
       "hoist": false,
       "position": 10,
-      "permissions": "274914725440",
-      "mentionable": false
-    },
-    {
-      "id": "1547320101643096134",
-      "name": "Politist",
-      "color": 255,
-      "hoist": true,
-      "position": 21,
       "permissions": "274914725440",
       "mentionable": false
     },
@@ -218,93 +272,48 @@
       "mentionable": false
     },
     {
-      "id": "1547320096911786085",
-      "name": "Streamer",
-      "color": 16739179,
-      "hoist": true,
-      "position": 24,
+      "id": "1552053674497417296",
+      "name": "Mafie av. 1/2",
+      "color": 16777215,
+      "hoist": false,
+      "position": 8,
       "permissions": "274914725440",
       "mentionable": false
     },
     {
-      "id": "1547320106718330982",
-      "name": "Sindicat",
-      "color": 0,
-      "hoist": true,
-      "position": 17,
-      "permissions": "515433156160",
-      "mentionable": false
-    },
-    {
-      "id": "1547320113798193223",
-      "name": "Pc checker",
-      "color": 5665690,
-      "hoist": true,
-      "position": 28,
+      "id": "1552053721628934214",
+      "name": "Mafie av. 2/2",
+      "color": 16777215,
+      "hoist": false,
+      "position": 7,
       "permissions": "274914725440",
       "mentionable": false
     },
     {
-      "id": "1547320088364056576",
-      "name": "Head Moderator",
-      "color": 16416882,
-      "hoist": true,
-      "position": 32,
-      "permissions": "1632154021696",
-      "mentionable": false
-    },
-    {
-      "id": "1547320093950869574",
-      "name": "Trial Helper",
-      "color": 65280,
-      "hoist": true,
-      "position": 29,
-      "permissions": "274935696960",
-      "mentionable": false
-    },
-    {
-      "id": "1547320089856966836",
-      "name": "Moderator",
-      "color": 39026,
-      "hoist": true,
-      "position": 31,
-      "permissions": "274944085568",
-      "mentionable": false
-    },
-    {
-      "id": "1552042085023088761",
-      "name": "Co-Lider Smurd",
-      "color": 8388736,
-      "hoist": true,
-      "position": 19,
+      "id": "1552057545307324467",
+      "name": "Staff warn 1/3",
+      "color": 16777215,
+      "hoist": false,
+      "position": 6,
       "permissions": "274914725440",
       "mentionable": false
     },
     {
-      "id": "1547320105019379792",
-      "name": "Medic",
-      "color": 8388736,
-      "hoist": true,
-      "position": 18,
+      "id": "1552057640790786149",
+      "name": "Staff warn 2/3",
+      "color": 16777215,
+      "hoist": false,
+      "position": 5,
       "permissions": "274914725440",
       "mentionable": false
     },
     {
-      "id": "1547320087193583646",
-      "name": "Administrator",
-      "color": 65535,
-      "hoist": true,
-      "position": 33,
-      "permissions": "1632422457152",
-      "mentionable": false
-    },
-    {
-      "id": "1547320103723470991",
-      "name": "Lider Smurd",
-      "color": 8388736,
-      "hoist": true,
-      "position": 20,
-      "permissions": "515433156160",
+      "id": "1552057674630172704",
+      "name": "Staff warn 3/3",
+      "color": 16777215,
+      "hoist": false,
+      "position": 4,
+      "permissions": "274914725440",
       "mentionable": false
     },
     {
@@ -317,21 +326,12 @@
       "mentionable": false
     },
     {
-      "id": "1552053110967504938",
-      "name": "Co-Lider Mafie",
-      "color": 16777215,
-      "hoist": false,
-      "position": 15,
-      "permissions": "274914725440",
-      "mentionable": false
-    },
-    {
-      "id": "1547320092293861506",
-      "name": "Helper",
-      "color": 32768,
+      "id": "1567639381181989084",
+      "name": "Owner",
+      "color": 16736531,
       "hoist": true,
-      "position": 30,
-      "permissions": "274935696960",
+      "position": 37,
+      "permissions": "8866461766385663",
       "mentionable": false
     }
   ],
@@ -443,6 +443,798 @@
       "bitrate": null,
       "userLimit": null,
       "messages": [
+        {
+          "id": "1577745435202949151",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-02T17:57:04.845Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@firicel112](https://discord.com/users/1124007967621124258)\n**Adăugate:** —\n**Eliminate:** <@&1553172616980856873>",
+              "color": 5793266,
+              "timestamp": "2026-12-02T17:57:04.732000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577745433214713969",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-02T17:57:04.371Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@firicel112](https://discord.com/users/1124007967621124258)\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-12-02T17:57:04.206000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577745349538353301",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-02T17:56:44.421Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@firicel112](https://discord.com/users/1124007967621124258)\n**Adăugate:** <@&1553172616980856873>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-12-02T17:56:44.346000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577745292009148549",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-02T17:56:30.705Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "👋 Membru nou",
+              "description": "[@firicel112](https://discord.com/users/1124007967621124258)\n**ID:** `1124007967621124258`\n**Invitat de:** 🔗 Link Custom Server (`discord.gg/viberomania`) (`viberomania`)",
+              "color": 5763719,
+              "timestamp": "2026-12-02T17:56:30.541000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577482093003546846",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-02T00:30:39.172Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@balauru26](https://discord.com/users/1470843838108012565)\n**Adăugate:** —\n**Eliminate:** <@&1553172616980856873>",
+              "color": 5793266,
+              "timestamp": "2026-12-02T00:30:38.940000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577482091522695259",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-02T00:30:38.819Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@balauru26](https://discord.com/users/1470843838108012565)\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-12-02T00:30:38.676000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577482051844841544",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-02T00:30:29.359Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@balauru26](https://discord.com/users/1470843838108012565)\n**Adăugate:** <@&1553172616980856873>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-12-02T00:30:29.201000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577482016184860904",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-02T00:30:20.857Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "👋 Membru nou",
+              "description": "[@balauru26](https://discord.com/users/1470843838108012565)\n**ID:** `1470843838108012565`\n**Invitat de:** 🔗 Link Custom Server (`discord.gg/viberomania`) (`viberomania`)",
+              "color": 5763719,
+              "timestamp": "2026-12-02T00:30:20.659000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577372963425226787",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-01T17:17:00.653Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@claudiuadrian94](https://discord.com/users/337353465426739200)\n**Adăugate:** —\n**Eliminate:** <@&1547320084567953459>",
+              "color": 5793266,
+              "timestamp": "2026-12-01T17:17:00.527000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577372954054889607",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-01T17:16:58.419Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@claudiuadrian94](https://discord.com/users/337353465426739200)\n**Adăugate:** —\n**Eliminate:** <@&1547319521562595348>",
+              "color": 5793266,
+              "timestamp": "2026-12-01T17:16:58.288000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577372938347479210",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-01T17:16:54.674Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@claudiuadrian94](https://discord.com/users/337353465426739200)\n**Adăugate:** <@&1567639381181989084>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-12-01T17:16:54.545000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577324419397980202",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-01T14:04:06.855Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🚪 Membru ieșit",
+              "description": "[@andreas08666](https://discord.com/users/1534094719741591604)\n**ID:** `1534094719741591604`",
+              "color": 15548997,
+              "timestamp": "2026-12-01T14:04:06.692000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577177351064916070",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-01T04:19:43.032Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "✏️ Mesaj editat",
+              "description": "Autor: <@361897404846309386>\nCanal: <#1547320155111948349>\n\n**Vechi:** .\n**Nou:** @everyone",
+              "color": 5793266,
+              "timestamp": "2026-12-01T04:19:42.921000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577177282869723137",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-12-01T04:19:26.773Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "✏️ Mesaj editat",
+              "description": "Autor: <@361897404846309386>\nCanal: <#1547320155111948349>\n\n**Vechi:** @everyone\n**Nou:** .",
+              "color": 5793266,
+              "timestamp": "2026-12-01T04:19:26.635000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577060740664131595",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-30T20:36:20.946Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@yolooo](https://discord.com/users/202428864021004288)\n**Adăugate:** —\n**Eliminate:** <@&1553172616980856873>",
+              "color": 5793266,
+              "timestamp": "2026-11-30T20:36:20.819000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577060738722177136",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-30T20:36:20.483Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@yolooo](https://discord.com/users/202428864021004288)\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-11-30T20:36:20.352000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577060705620983960",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-30T20:36:12.591Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@yolooo](https://discord.com/users/202428864021004288)\n**Adăugate:** <@&1553172616980856873>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-11-30T20:36:12.397000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577060607230746785",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-30T20:35:49.133Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "👋 Membru nou",
+              "description": "[@yolooo](https://discord.com/users/202428864021004288)\n**ID:** `202428864021004288`\n**Invitat de:** 🔗 Link Custom Server (`discord.gg/viberomania`) (`viberomania`)",
+              "color": 5763719,
+              "timestamp": "2026-11-30T20:35:49.030000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1577003776982777919",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-30T16:49:59.746Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@ernesto.6_9](https://discord.com/users/490241926549995521)\n**Adăugate:** <@&1547320081019572247>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-11-30T16:49:59.572000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576723188258185257",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T22:15:02.181Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@ernesto.6_9](https://discord.com/users/490241926549995521)\n**Adăugate:** —\n**Eliminate:** <@&1553172616980856873>",
+              "color": 5793266,
+              "timestamp": "2026-11-29T22:15:02.026000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576723184252752058",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T22:15:01.226Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@ernesto.6_9](https://discord.com/users/490241926549995521)\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-11-29T22:15:01.205000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576723163834876008",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T22:14:56.358Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@ernesto.6_9](https://discord.com/users/490241926549995521)\n**Adăugate:** <@&1553172616980856873>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-11-29T22:14:56.253000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576723138169798699",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T22:14:50.239Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "👋 Membru nou",
+              "description": "[@ernesto.6_9](https://discord.com/users/490241926549995521)\n**ID:** `490241926549995521`\n**Invitat de:** 🔗 Link Custom Server (`discord.gg/viberomania`) (`viberomania`)",
+              "color": 5763719,
+              "timestamp": "2026-11-29T22:14:50.128000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576649217424752661",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:21:06.160Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@alexandrua.](https://discord.com/users/169144008499527681)\n**Adăugate:** —\n**Eliminate:** <@&1547320087193583646>",
+              "color": 5793266,
+              "timestamp": "2026-11-29T17:21:06.030000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576649215277539503",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:21:05.648Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@alexandrua.](https://discord.com/users/169144008499527681)\n**Adăugate:** —\n**Eliminate:** <@&1547320088364056576>",
+              "color": 5793266,
+              "timestamp": "2026-11-29T17:21:05.536000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576649208042102888",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:21:03.923Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@alexandrua.](https://discord.com/users/169144008499527681)\n**Adăugate:** —\n**Eliminate:** <@&1553172616980856873>",
+              "color": 5793266,
+              "timestamp": "2026-11-29T17:21:03.845000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576649200458801265",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:21:02.115Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@alexandrua.](https://discord.com/users/169144008499527681)\n**Adăugate:** <@&1553172616980856873>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-11-29T17:21:01.934000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576649185392853083",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:20:58.523Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@alexandrua.](https://discord.com/users/169144008499527681)\n**Adăugate:** <@&1547320088364056576>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-11-29T17:20:58.367000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576649177851502758",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:20:56.725Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@alexandrua.](https://discord.com/users/169144008499527681)\n**Adăugate:** <@&1547320087193583646>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-11-29T17:20:56.629000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576649119575965867",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:20:42.831Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "[@alexandrua.](https://discord.com/users/169144008499527681)\n**Adăugate:** —\n**Eliminate:** <@&1547320081019572247>",
+              "color": 5793266,
+              "timestamp": "2026-11-29T17:20:42.667000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576585418659602434",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T13:07:35.349Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "<@337353465426739200>\n**Adăugate:** <@&1547320084567953459>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-11-29T13:07:35.273000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576175659061870746",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-28T09:59:21.048Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "<@564389222883262469>\n**Adăugate:** —\n**Eliminate:** <@&1553172616980856873>",
+              "color": 5793266,
+              "timestamp": "2026-11-28T09:59:20.922000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576175657266712767",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-28T09:59:20.620Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "<@564389222883262469>\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-11-28T09:59:20.499000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576175440157089934",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-28T09:58:28.857Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🎭 Roluri modificate",
+              "description": "<@564389222883262469>\n**Adăugate:** <@&1553172616980856873>\n**Eliminate:** —",
+              "color": 5793266,
+              "timestamp": "2026-11-28T09:58:28.723000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576175395487617035",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-28T09:58:18.207Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "👋 Membru nou",
+              "description": "[@relaxzu](https://discord.com/users/564389222883262469)\n**ID:** `564389222883262469`\n**Invitat de:** 🔗 Link Custom Server (`discord.gg/viberomania`) (`viberomania`)",
+              "color": 5763719,
+              "timestamp": "2026-11-28T09:58:18.092000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1575617364500807902",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-26T21:00:53.252Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🚪 Membru ieșit",
+              "description": "[@italianusef](https://discord.com/users/1436047448932880424)\n**ID:** `1436047448932880424`",
+              "color": 15548997,
+              "timestamp": "2026-11-26T21:00:52.304000+00:00",
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
         {
           "id": "1575028774330830882",
           "author": {
@@ -750,798 +1542,6 @@
             }
           ],
           "attachments": []
-        },
-        {
-          "id": "1574435831890841733",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-23T14:45:53.926Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@1181291194681135164>\n**Adăugate:** —\n**Eliminate:** <@&1553172616980856873>",
-              "color": 5793266,
-              "timestamp": "2026-11-23T14:45:53.733000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1574435830112583813",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-23T14:45:53.502Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@1181291194681135164>\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-23T14:45:53.359000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1574435752195129418",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-23T14:45:34.925Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@1181291194681135164>\n**Adăugate:** <@&1553172616980856873>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-23T14:45:34.843000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1574435723015225539",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-23T14:45:27.968Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "👋 Membru nou",
-              "description": "<@1181291194681135164> (**bitches0877_41505**)\n**ID:** `1181291194681135164`\n**Invitat de:** 🔗 Link Custom Server (`discord.gg/viberomania`) (`viberomania`)",
-              "color": 5763719,
-              "timestamp": "2026-11-23T14:45:25.040000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1574053751579353272",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-22T13:27:38.881Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@549204944255844363>\n**Adăugate:** —\n**Eliminate:** <@&1553172616980856873>",
-              "color": 5793266,
-              "timestamp": "2026-11-22T13:27:38.673000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1574053749754695761",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-22T13:27:38.446Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@549204944255844363>\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-22T13:27:38.228000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1574053734357541065",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-22T13:27:34.775Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@549204944255844363>\n**Adăugate:** <@&1553172616980856873>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-22T13:27:34.617000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1574053665759699137",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-22T13:27:18.420Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "👋 Membru nou",
-              "description": "<@549204944255844363> (**alee.q26**)\n**ID:** `549204944255844363`\n**Invitat de:** 🔗 Link Custom Server (`discord.gg/viberomania`) (`viberomania`)",
-              "color": 5763719,
-              "timestamp": "2026-11-22T13:27:18.304000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1574048582640861256",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-22T13:07:06.510Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@714579243819991112>\n**Adăugate:** —\n**Eliminate:** <@&1553172616980856873>",
-              "color": 5793266,
-              "timestamp": "2026-11-22T13:07:06.389000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1574048580413689928",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-22T13:07:05.979Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@714579243819991112>\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-22T13:07:05.814000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1574048499685789830",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-22T13:06:46.732Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@714579243819991112>\n**Adăugate:** <@&1553172616980856873>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-22T13:06:46.628000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1574048452847861811",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-22T13:06:35.565Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "👋 Membru nou",
-              "description": "<@714579243819991112> (**45_mario**)\n**ID:** `714579243819991112`\n**Invitat de:** 🔗 Link Custom Server (`discord.gg/viberomania`) (`viberomania`)",
-              "color": 5763719,
-              "timestamp": "2026-11-22T13:06:35.281000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573759628502638754",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T17:58:54.475Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "✏️ Mesaj editat",
-              "description": "Autor: <@361897404846309386>\nCanal: <#1547320155111948349>\n\n**Vechi:** 🎮🔥 **MEGA GIVEAWAY – CÂȘTIGĂ O CHEIE GTA VI!** 🔥🎮\n\nVIBE ROMÂNIA ROLEPLAY îți oferă șansa de a câștiga o cheie pentru mult așteptatul **GRAND THEFT AUTO VI!** 🚀\n\nDa, ai citit bine! Poți fi unul dintre primii norocoși care se vor bucura de GTA VI, iar tot ce trebuie să faci este să respecți câteva condiții simple! 👀\n\n🏆 **PREMIU: 1 CHEIE GRAND THEFT AUTO VI**\n\n📋 **CONDIȚII DE PARTICIPARE:**\n\n1️⃣ Follow pe toate cele 3 platforme:\n- TikTok: https://www.tiktok.com/@viberomania.ro\n- Instagram: https://www.instagram.com/viberomania.ro/\n- YouTube: https://www.youtube.com/@VibeRomaniaRo\n\n2️⃣ Like și Share la postarea acestui giveaway.\n\n3️⃣ Giveaway-ul trebuie să atingă minimum **150 de participanți** pentru a avea loc extragerea.\n\n4️⃣ Înscrierea se face exclusiv pe Discord, în canalul **#🎁-giveaway**. Pentru a putea participa, trebuie să aveți contul verificat pe server!\n\n📅 **DATA EXTRAGERII: 1 DECEMBRIE**\n\n⚠️ **REGULAMENT ȘI ATENȚIONĂRI:**\n\n❌ Participanții care încearcă să se înscrie cu mai multe conturi și sunt identificați de sistemul nostru vor fi descalificați.\n\n❌ Orice participant care nu respectă toate condițiile de înscriere va fi descalificat.\n\n🔄 Dacă persoana extrasă nu îndeplinește toate condițiile de participare, extragerea se va relua până când va fi desemnat un câștigător eligibil.\n\n🔥 **Nu rata ocazia!** Invită-ți prietenii, participă și poate chiar TU vei câștiga cheia GTA VI!\n\n👑 **VIBE ROMÂNIA ROLEPLAY – MAI MULT DECÂT UN SERVER, O COMUNITATE!** 🇷🇴\n\nMult \n**Nou:** 🎮🔥 **MEGA GIVEAWAY – CÂȘTIGĂ O CHEIE GTA VI!** 🔥🎮\n\nVIBE ROMÂNIA ROLEPLAY îți oferă șansa de a câștiga o cheie pentru mult așteptatul **GRAND THEFT AUTO VI!** 🚀\n\nDa, ai citit bine! Poți fi unul dintre primii norocoși care se vor bucura de GTA VI, iar tot ce trebuie să faci este să respecți câteva condiții simple! 👀\n\n🏆 **PREMIU: 1 CHEIE GRAND THEFT AUTO VI**\n\n📋 **CONDIȚII DE PARTICIPARE:**\n\n1️⃣ Follow pe toate cele 3 platforme:\n- TikTok: https://www.tiktok.com/@viberomania.ro\n- Instagram: https://www.instagram.com/viberomania.ro/\n- YouTube: https://www.youtube.com/@VibeRomaniaRo\n\n2️⃣ Like și Share la postarea acestui giveaway.\n\n3️⃣ Giveaway-ul trebuie să atingă minimum **150 de participanți** pentru a avea loc extragerea.\n\n4️⃣ Înscrierea se face exclusiv pe Discord, în canalul <#1573744614089949296> . Pentru a putea participa, trebuie să aveți contul verificat pe server!\n\n📅 **DATA EXTRAGERII: 1 DECEMBRIE**\n\n⚠️ **REGULAMENT ȘI ATENȚIONĂRI:**\n\n❌ Participanții care încearcă să se înscrie cu mai multe conturi și sunt identificați de sistemul nostru vor fi descalificați.\n\n❌ Orice participant care nu respectă toate condițiile de înscriere va fi descalificat.\n\n🔄 Dacă persoana extrasă nu îndeplinește toate condițiile de participare, extragerea se va relua până când va fi desemnat un câștigător eligibil.\n\n🔥 **Nu rata ocazia!** Invită-ți prietenii, participă și poate chiar TU vei câștiga cheia GTA VI!\n\n👑 **VIBE ROMÂNIA ROLEPLAY – MAI MULT DECÂT UN SERVER, O COMUNITATE!** 🇷🇴",
-              "color": 5793266,
-              "timestamp": "2026-11-21T17:58:54.288000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573759425335009281",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T17:58:06.036Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "✏️ Mesaj editat",
-              "description": "Autor: <@361897404846309386>\nCanal: <#1547320155111948349>\n\n**Vechi:** —\n**Nou:** @everyone",
-              "color": 5793266,
-              "timestamp": "2026-11-21T17:58:05.854000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573749203602116791",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T17:17:28.985Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@361897404846309386>\n**Adăugate:** <@&1547320081019572247>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-21T17:17:28.837000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573749066452570243",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T17:16:56.286Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@361897404846309386>\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-21T17:16:56.104000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573749043400679425",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T17:16:50.790Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@361897404846309386>\n**Adăugate:** —\n**Eliminate:** <@&1547320081019572247>",
-              "color": 5793266,
-              "timestamp": "2026-11-21T17:16:50.638000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573746598834339962",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T17:07:07.960Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@530082442967646230>\n**Adăugate:** —\n**Eliminate:** <@&1547320087193583646>",
-              "color": 5793266,
-              "timestamp": "2026-11-21T17:07:07.821000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573746594078265567",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T17:07:06.826Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@530082442967646230>\n**Adăugate:** <@&1547320081019572247>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-21T17:07:06.689000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573746474842595330",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T17:06:38.398Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@530082442967646230>\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-21T17:06:38.152000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573746354902143168",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T17:06:09.802Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@530082442967646230>\n**Adăugate:** <@&1547320087193583646>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-21T17:06:09.619000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573743854761279570",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T16:56:13.722Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "👋 Membru nou",
-              "description": "<@530082442967646230> (**Giveaway Boat#2911**)\n**ID:** `530082442967646230`\n**Invitat de:** Necunoscut / Invitație Expirată",
-              "color": 5763719,
-              "timestamp": "2026-11-21T16:56:12.703000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573644458057269360",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T10:21:15.701Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🚪 Membru ieșit",
-              "description": "**1stmihai** (<@902572627397312533>)\n**ID:** `902572627397312533`",
-              "color": 15548997,
-              "timestamp": "2026-11-21T10:21:15.437000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573643863808020552",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T10:18:54.021Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@902572627397312533>\n**Adăugate:** —\n**Eliminate:** <@&1553172616980856873>",
-              "color": 5793266,
-              "timestamp": "2026-11-21T10:18:53.861000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573643846779281429",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T10:18:49.961Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@902572627397312533>\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-21T10:18:49.833000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573643825656631317",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T10:18:44.925Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@902572627397312533>\n**Adăugate:** <@&1553172616980856873>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-21T10:18:44.770000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573643792546795571",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-21T10:18:37.031Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "👋 Membru nou",
-              "description": "<@902572627397312533> (**1stmihai**)\n**ID:** `902572627397312533`\n**Invitat de:** 🔗 Link Custom Server (`discord.gg/viberomania`) (`viberomania`)",
-              "color": 5763719,
-              "timestamp": "2026-11-21T10:18:36.902000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573481751899279502",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-20T23:34:43.530Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🚪 Membru ieșit",
-              "description": "**zadpc** (<@295535897988956160>)\n**ID:** `295535897988956160`",
-              "color": 15548997,
-              "timestamp": "2026-11-20T23:34:43.391000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573481489386184883",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-20T23:33:40.942Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@295535897988956160>\n**Adăugate:** —\n**Eliminate:** <@&1553172616980856873>",
-              "color": 5793266,
-              "timestamp": "2026-11-20T23:33:40.796000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573481487687225406",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-20T23:33:40.537Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@295535897988956160>\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-20T23:33:40.379000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573481450085421211",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-20T23:33:31.572Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@295535897988956160>\n**Adăugate:** <@&1553172616980856873>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-20T23:33:31.442000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573481421966807152",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-20T23:33:24.868Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "👋 Membru nou",
-              "description": "<@295535897988956160> (**zadpc**)\n**ID:** `295535897988956160`\n**Invitat de:** 🔗 Link Custom Server (`discord.gg/viberomania`) (`viberomania`)",
-              "color": 5763719,
-              "timestamp": "2026-11-20T23:33:24.766000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1573347585173749906",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-20T14:41:35.690Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🚪 Membru ieșit",
-              "description": "**laursef_** (<@1547973632825761810>)\n**ID:** `1547973632825761810`",
-              "color": 15548997,
-              "timestamp": "2026-11-20T14:41:35.411000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1572306303659937803",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-17T17:43:54.831Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@600990532994465792>\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-17T17:43:54.580000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1572306298937155635",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-17T17:43:53.705Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@600990532994465792>\n**Adăugate:** —\n**Eliminate:** <@&1547320116944044032>",
-              "color": 5793266,
-              "timestamp": "2026-11-17T17:43:53.572000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1572306295602553023",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-11-17T17:43:52.910Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎭 Roluri modificate",
-              "description": "<@600990532994465792>\n**Adăugate:** <@&1547320116944044032>\n**Eliminate:** —",
-              "color": 5793266,
-              "timestamp": "2026-11-17T17:43:52.722000+00:00",
-              "content_scan_version": 0
-            }
-          ],
-          "attachments": []
         }
       ]
     },
@@ -1559,15 +1559,15 @@
           "deny": "2048"
         },
         {
-          "id": "1547320085956403313",
-          "type": 0,
-          "allow": "66560",
-          "deny": "0"
-        },
-        {
           "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
+          "deny": "0"
+        },
+        {
+          "id": "1547320085956403313",
+          "type": 0,
+          "allow": "66560",
           "deny": "0"
         },
         {
@@ -1725,13 +1725,13 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -1779,6 +1779,45 @@
       "bitrate": null,
       "userLimit": null,
       "messages": [
+        {
+          "id": "1576553281117753535",
+          "author": {
+            "id": "1500353651863060563",
+            "tag": "0abracadabra",
+            "bot": false
+          },
+          "content": "Sunt plecată din oraș",
+          "pinned": false,
+          "createdAt": "2026-11-29T10:59:53.162Z",
+          "embeds": [],
+          "attachments": []
+        },
+        {
+          "id": "1576531144650924153",
+          "author": {
+            "id": "361897404846309386",
+            "tag": "antic6459",
+            "bot": false
+          },
+          "content": "<@&1547320092293861506> <@&1547320089856966836> <@&1547320088364056576> <@&1547320087193583646> <@&1547320085956403313>",
+          "pinned": false,
+          "createdAt": "2026-11-29T09:31:55.417Z",
+          "embeds": [],
+          "attachments": []
+        },
+        {
+          "id": "1576531015009042593",
+          "author": {
+            "id": "361897404846309386",
+            "tag": "antic6459",
+            "bot": false
+          },
+          "content": "Poate cineva sa intre sa testam?",
+          "pinned": false,
+          "createdAt": "2026-11-29T09:31:24.508Z",
+          "embeds": [],
+          "attachments": []
+        },
         {
           "id": "1574842059716694026",
           "author": {
@@ -2144,7 +2183,7 @@
           "attachments": [
             {
               "name": "discord-temp-D2E05117-7F16-4C9F-A578-14CF8646900D.jpg",
-              "url": "https://cdn.discordapp.com/attachments/1547320146161565756/1570439618384629903/discord-temp-D2E05117-7F16-4C9F-A578-14CF8646900D.jpg?ex=6b083cde&is=6b06eb5e&hm=fabd989025ca70690fcdb2e0a2a42aff172aac339393020974f14341894e961c&"
+              "url": "https://cdn.discordapp.com/attachments/1547320146161565756/1570439618384629903/discord-temp-D2E05117-7F16-4C9F-A578-14CF8646900D.jpg?ex=6b11775e&is=6b1025de&hm=46f6ae61243cf6bcd431b4d6a9cf4d0952f694adafacf8a9c74e3985dc394370&"
             }
           ]
         },
@@ -2383,7 +2422,7 @@
           "attachments": [
             {
               "name": "3BA9CA1B-B63E-40EC-ABEE-1535EECAF26B.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320146161565756/1567483122738536468/3BA9CA1B-B63E-40EC-ABEE-1535EECAF26B.png?ex=6b08b02a&is=6b075eaa&hm=af5b567ebd3001e837b504450d594f2b37b9c0033f9c77d7d113e796d0cb4033&"
+              "url": "https://cdn.discordapp.com/attachments/1547320146161565756/1567483122738536468/3BA9CA1B-B63E-40EC-ABEE-1535EECAF26B.png?ex=6b11eaaa&is=6b10992a&hm=710570274136313d8b676d0f99085336de41a4a19b58b6ac061c697c057465f5&"
             }
           ]
         },
@@ -2397,45 +2436,6 @@
           "content": "Ieși puțin după deffffff",
           "pinned": false,
           "createdAt": "2026-11-01T13:24:24.554Z",
-          "embeds": [],
-          "attachments": []
-        },
-        {
-          "id": "1566442727837802647",
-          "author": {
-            "id": "1500353651863060563",
-            "tag": "0abracadabra",
-            "bot": false
-          },
-          "content": "<@600990532994465792>",
-          "pinned": false,
-          "createdAt": "2026-11-01T13:24:09.415Z",
-          "embeds": [],
-          "attachments": []
-        },
-        {
-          "id": "1566442705540616363",
-          "author": {
-            "id": "1500353651863060563",
-            "tag": "0abracadabra",
-            "bot": false
-          },
-          "content": "<@600990532994465792>",
-          "pinned": false,
-          "createdAt": "2026-11-01T13:24:04.099Z",
-          "embeds": [],
-          "attachments": []
-        },
-        {
-          "id": "1565655485695139901",
-          "author": {
-            "id": "1500353651863060563",
-            "tag": "0abracadabra",
-            "bot": false
-          },
-          "content": "<@361897404846309386>  creează o cameră pentru feed-back staff unde fiecare jucător o să scrie feed-back ul în urma interacțiunii cu staff ul",
-          "pinned": false,
-          "createdAt": "2026-10-30T09:15:56.262Z",
           "embeds": [],
           "attachments": []
         }
@@ -2455,16 +2455,16 @@
           "deny": "2048"
         },
         {
-          "id": "1547320085956403313",
-          "type": 0,
-          "allow": "66560",
-          "deny": "2048"
-        },
-        {
           "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
+        },
+        {
+          "id": "1547320085956403313",
+          "type": 0,
+          "allow": "66560",
+          "deny": "2048"
         },
         {
           "id": "1547320088364056576",
@@ -2607,16 +2607,16 @@
           "deny": "0"
         },
         {
-          "id": "402953924614815745",
-          "type": 0,
-          "allow": "0",
-          "deny": "1024"
-        },
-        {
           "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
           "deny": "0"
+        },
+        {
+          "id": "402953924614815745",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
         },
         {
           "id": "1547320084567953459",
@@ -2631,6 +2631,366 @@
       "bitrate": null,
       "userLimit": null,
       "messages": [
+        {
+          "id": "1576653856681627649",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:39:32.245Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🔴 Ticket Închis & Rezolvat",
+              "color": 15158332,
+              "timestamp": "2026-11-29T17:39:32.132000+00:00",
+              "fields": [
+                {
+                  "name": "Canal",
+                  "value": "`#ticket-alexandrua`",
+                  "inline": true
+                },
+                {
+                  "name": "Închis/Rezolvat de",
+                  "value": "<@169144008499527681> (alexandrua.)",
+                  "inline": true
+                }
+              ],
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576653841062170865",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:39:28.521Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🟡 Ticket Preluat",
+              "color": 15844367,
+              "timestamp": "2026-11-29T17:39:28.393000+00:00",
+              "fields": [
+                {
+                  "name": "Canal",
+                  "value": "<#1576653356993093742> (`#ticket-alexandrua`)",
+                  "inline": true
+                },
+                {
+                  "name": "Preluat de",
+                  "value": "<@169144008499527681> (alexandrua.)",
+                  "inline": true
+                }
+              ],
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576653360059121727",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:37:33.841Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🟢 Ticket Nou Creat",
+              "color": 3066993,
+              "timestamp": "2026-11-29T17:37:33.678000+00:00",
+              "fields": [
+                {
+                  "name": "Canal",
+                  "value": "<#1576653356993093742> (`#ticket-alexandrua`)",
+                  "inline": true
+                },
+                {
+                  "name": "Utilizator",
+                  "value": "<@169144008499527681> (alexandrua.)",
+                  "inline": true
+                },
+                {
+                  "name": "Tip",
+                  "value": "📋 Reclamatie",
+                  "inline": true
+                },
+                {
+                  "name": "Motiv",
+                  "value": "vreau sa va reclam",
+                  "inline": false
+                }
+              ],
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576653293600383037",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:37:17.996Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🔴 Ticket Închis & Rezolvat",
+              "color": 15158332,
+              "timestamp": "2026-11-29T17:37:17.868000+00:00",
+              "fields": [
+                {
+                  "name": "Canal",
+                  "value": "`#ticket-rraull1337`",
+                  "inline": true
+                },
+                {
+                  "name": "Închis/Rezolvat de",
+                  "value": "<@169144008499527681> (alexandrua.)",
+                  "inline": true
+                }
+              ],
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576652890490282188",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:35:41.887Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🔴 Ticket Închis & Rezolvat",
+              "color": 15158332,
+              "timestamp": "2026-11-29T17:35:41.755000+00:00",
+              "fields": [
+                {
+                  "name": "Canal",
+                  "value": "`#ticket-alexandrua`",
+                  "inline": true
+                },
+                {
+                  "name": "Închis/Rezolvat de",
+                  "value": "<@169144008499527681> (alexandrua.)",
+                  "inline": true
+                }
+              ],
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576652490542284801",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:34:06.532Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🟡 Ticket Preluat",
+              "color": 15844367,
+              "timestamp": "2026-11-29T17:34:06.368000+00:00",
+              "fields": [
+                {
+                  "name": "Canal",
+                  "value": "<#1576652413719412918> (`#ticket-alexandrua`)",
+                  "inline": true
+                },
+                {
+                  "name": "Preluat de",
+                  "value": "<@169144008499527681> (alexandrua.)",
+                  "inline": true
+                }
+              ],
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576652416298786940",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:33:48.831Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🟢 Ticket Nou Creat",
+              "color": 3066993,
+              "timestamp": "2026-11-29T17:33:48.725000+00:00",
+              "fields": [
+                {
+                  "name": "Canal",
+                  "value": "<#1576652413719412918> (`#ticket-alexandrua`)",
+                  "inline": true
+                },
+                {
+                  "name": "Utilizator",
+                  "value": "<@169144008499527681> (alexandrua.)",
+                  "inline": true
+                },
+                {
+                  "name": "Tip",
+                  "value": "❓ Intrebare",
+                  "inline": true
+                },
+                {
+                  "name": "Motiv",
+                  "value": "se adreseaza",
+                  "inline": false
+                }
+              ],
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576651988698013970",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:32:06.883Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🔴 Ticket Închis & Rezolvat",
+              "color": 15158332,
+              "timestamp": "2026-11-29T17:32:06.755000+00:00",
+              "fields": [
+                {
+                  "name": "Canal",
+                  "value": "`#ticket-alexandrua`",
+                  "inline": true
+                },
+                {
+                  "name": "Închis/Rezolvat de",
+                  "value": "<@169144008499527681> (alexandrua.)",
+                  "inline": true
+                }
+              ],
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576651930128752791",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:31:52.919Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🟡 Ticket Preluat",
+              "color": 15844367,
+              "timestamp": "2026-11-29T17:31:52.784000+00:00",
+              "fields": [
+                {
+                  "name": "Canal",
+                  "value": "<#1576651906044924005> (`#ticket-alexandrua`)",
+                  "inline": true
+                },
+                {
+                  "name": "Preluat de",
+                  "value": "<@169144008499527681> (alexandrua.)",
+                  "inline": true
+                }
+              ],
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
+        {
+          "id": "1576651909056430141",
+          "author": {
+            "id": "1547311022191153162",
+            "tag": "Vibe_Agent#8152",
+            "bot": true
+          },
+          "content": "",
+          "pinned": false,
+          "createdAt": "2026-11-29T17:31:47.895Z",
+          "embeds": [
+            {
+              "type": "rich",
+              "title": "🟢 Ticket Nou Creat",
+              "color": 3066993,
+              "timestamp": "2026-11-29T17:31:47.712000+00:00",
+              "fields": [
+                {
+                  "name": "Canal",
+                  "value": "<#1576651906044924005> (`#ticket-alexandrua`)",
+                  "inline": true
+                },
+                {
+                  "name": "Utilizator",
+                  "value": "<@169144008499527681> (alexandrua.)",
+                  "inline": true
+                },
+                {
+                  "name": "Tip",
+                  "value": "📩 Cerere",
+                  "inline": true
+                },
+                {
+                  "name": "Motiv",
+                  "value": "test test",
+                  "inline": false
+                }
+              ],
+              "content_scan_version": 0
+            }
+          ],
+          "attachments": []
+        },
         {
           "id": "1574522001089896510",
           "author": {
@@ -4085,356 +4445,6 @@
             }
           ],
           "attachments": []
-        },
-        {
-          "id": "1557859932584415345",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-10-08T20:59:11.566Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🔴 Ticket Închis & Rezolvat",
-              "color": 15158332,
-              "timestamp": "2026-10-08T20:59:11.475000+00:00",
-              "fields": [
-                {
-                  "name": "Canal",
-                  "value": "ticket-nusuntmarianmm",
-                  "inline": true
-                },
-                {
-                  "name": "Închis/Rezolvat de",
-                  "value": "<@1542865513166930070> (nusuntmarian.mm)",
-                  "inline": true
-                }
-              ],
-              "content_scan_version": 4
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1557859614253654107",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-10-08T20:57:55.670Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🟡 Ticket Preluat",
-              "color": 15844367,
-              "timestamp": "2026-10-08T20:57:55.532000+00:00",
-              "fields": [
-                {
-                  "name": "Canal",
-                  "value": "<#1557859574273544292>",
-                  "inline": true
-                },
-                {
-                  "name": "Preluat de",
-                  "value": "<@1542865513166930070> (nusuntmarian.mm)",
-                  "inline": true
-                }
-              ],
-              "content_scan_version": 4
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1557859577100501005",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-10-08T20:57:46.812Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🟢 Ticket Nou Creat",
-              "color": 3066993,
-              "timestamp": "2026-10-08T20:57:46.668000+00:00",
-              "fields": [
-                {
-                  "name": "Canal",
-                  "value": "<#1557859574273544292> (ticket-nusuntmarianmm)",
-                  "inline": true
-                },
-                {
-                  "name": "Utilizator",
-                  "value": "<@1542865513166930070> (nusuntmarian.mm)",
-                  "inline": true
-                },
-                {
-                  "name": "Motiv",
-                  "value": "test",
-                  "inline": false
-                }
-              ],
-              "content_scan_version": 4
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1557859468539330591",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-10-08T20:57:20.929Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🔴 Ticket Închis & Rezolvat",
-              "color": 15158332,
-              "timestamp": "2026-10-08T20:57:20.679000+00:00",
-              "fields": [
-                {
-                  "name": "Canal",
-                  "value": "ticket-nusuntmarianmm",
-                  "inline": true
-                },
-                {
-                  "name": "Închis/Rezolvat de",
-                  "value": "<@1542865513166930070> (nusuntmarian.mm)",
-                  "inline": true
-                }
-              ],
-              "content_scan_version": 4
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1557859449341743146",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-10-08T20:57:16.352Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🔴 Ticket Închis & Rezolvat",
-              "color": 15158332,
-              "timestamp": "2026-10-08T20:57:15.870000+00:00",
-              "fields": [
-                {
-                  "name": "Canal",
-                  "value": "ticket-antic6459",
-                  "inline": true
-                },
-                {
-                  "name": "Închis/Rezolvat de",
-                  "value": "<@361897404846309386> (antic6459)",
-                  "inline": true
-                }
-              ],
-              "content_scan_version": 4
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1557859414382350423",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-10-08T20:57:08.017Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🟡 Ticket Preluat",
-              "color": 15844367,
-              "timestamp": "2026-10-08T20:57:07.928000+00:00",
-              "fields": [
-                {
-                  "name": "Canal",
-                  "value": "<#1557859380572192809>",
-                  "inline": true
-                },
-                {
-                  "name": "Preluat de",
-                  "value": "<@361897404846309386> (antic6459)",
-                  "inline": true
-                }
-              ],
-              "content_scan_version": 4
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1557859383591960639",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-10-08T20:57:00.676Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🟢 Ticket Nou Creat",
-              "color": 3066993,
-              "timestamp": "2026-10-08T20:57:00.608000+00:00",
-              "fields": [
-                {
-                  "name": "Canal",
-                  "value": "<#1557859380572192809> (ticket-antic6459)",
-                  "inline": true
-                },
-                {
-                  "name": "Utilizator",
-                  "value": "<@361897404846309386> (antic6459)",
-                  "inline": true
-                },
-                {
-                  "name": "Motiv",
-                  "value": "asdas",
-                  "inline": false
-                }
-              ],
-              "content_scan_version": 4
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1557859187902517289",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-10-08T20:56:14.020Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🟢 Ticket Nou Creat",
-              "color": 3066993,
-              "timestamp": "2026-10-08T20:56:13.833000+00:00",
-              "fields": [
-                {
-                  "name": "Canal",
-                  "value": "<#1557859182625947791> (ticket-nusuntmarianmm)",
-                  "inline": true
-                },
-                {
-                  "name": "Utilizator",
-                  "value": "<@1542865513166930070> (nusuntmarian.mm)",
-                  "inline": true
-                },
-                {
-                  "name": "Motiv",
-                  "value": "Reclamatie staff",
-                  "inline": false
-                }
-              ],
-              "content_scan_version": 4
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1557822926709854349",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-10-08T18:32:08.678Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🔴 Ticket Închis & Rezolvat",
-              "color": 15158332,
-              "timestamp": "2026-10-08T18:32:08.267000+00:00",
-              "fields": [
-                {
-                  "name": "Canal",
-                  "value": "ticket-alexandrua",
-                  "inline": true
-                },
-                {
-                  "name": "Închis/Rezolvat de",
-                  "value": "<@169144008499527681> (alexandrua.)",
-                  "inline": true
-                }
-              ],
-              "content_scan_version": 4
-            }
-          ],
-          "attachments": []
-        },
-        {
-          "id": "1557822890873724929",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "",
-          "pinned": false,
-          "createdAt": "2026-10-08T18:32:00.134Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🟢 Ticket Nou Creat",
-              "color": 3066993,
-              "timestamp": "2026-10-08T18:31:59.983000+00:00",
-              "fields": [
-                {
-                  "name": "Canal",
-                  "value": "<#1557822887593771018> (ticket-alexandrua)",
-                  "inline": true
-                },
-                {
-                  "name": "Utilizator",
-                  "value": "<@169144008499527681> (alexandrua.)",
-                  "inline": true
-                },
-                {
-                  "name": "Motiv",
-                  "value": "Test",
-                  "inline": false
-                }
-              ],
-              "content_scan_version": 4
-            }
-          ],
-          "attachments": []
         }
       ]
     },
@@ -4581,10 +4591,10 @@
       "position": 0,
       "permissionOverwrites": [
         {
-          "id": "1547320099890004092",
+          "id": "1547320116944044032",
           "type": 0,
-          "allow": "1024",
-          "deny": "0"
+          "allow": "66624",
+          "deny": "2048"
         },
         {
           "id": "1547320096911786085",
@@ -4605,10 +4615,10 @@
           "deny": "0"
         },
         {
-          "id": "1547320116944044032",
+          "id": "1547320108706177107",
           "type": 0,
-          "allow": "66624",
-          "deny": "2048"
+          "allow": "1024",
+          "deny": "0"
         },
         {
           "id": "1547320092293861506",
@@ -4629,7 +4639,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320115811590204",
+          "id": "1547320113798193223",
           "type": 0,
           "allow": "1024",
           "deny": "0"
@@ -4653,7 +4663,7 @@
           "deny": "0"
         },
         {
-          "id": "1552042085023088761",
+          "id": "1547320115811590204",
           "type": 0,
           "allow": "1024",
           "deny": "0"
@@ -4665,7 +4675,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320113798193223",
+          "id": "1552042085023088761",
           "type": 0,
           "allow": "1024",
           "deny": "0"
@@ -4677,7 +4687,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320108706177107",
+          "id": "1547320099890004092",
           "type": 0,
           "allow": "1024",
           "deny": "0"
@@ -4689,13 +4699,13 @@
           "deny": "0"
         },
         {
-          "id": "1552053110967504938",
+          "id": "1552042027884089344",
           "type": 0,
           "allow": "1024",
           "deny": "0"
         },
         {
-          "id": "1552042027884089344",
+          "id": "1552053110967504938",
           "type": 0,
           "allow": "1024",
           "deny": "0"
@@ -4793,7 +4803,7 @@
           "attachments": [
             {
               "name": "e70d90d6-d060-4cd1-ae41-dc0fb4cd0aa6.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320155111948349/1573759337267068990/e70d90d6-d060-4cd1-ae41-dc0fb4cd0aa6.png?ex=6b087319&is=6b072199&hm=b404db0113b2a72c7dbecf7b71b42f46fc0e576877c943104cf0ab44f4060869&"
+              "url": "https://cdn.discordapp.com/attachments/1547320155111948349/1573759337267068990/e70d90d6-d060-4cd1-ae41-dc0fb4cd0aa6.png?ex=6b11ad99&is=6b105c19&hm=be9977482f9014807cec6eae8bc1c1d45a933982004c1544eacbd5e04b8c626d&"
             }
           ]
         },
@@ -5021,16 +5031,16 @@
           "deny": "0"
         },
         {
-          "id": "402953924614815745",
-          "type": 0,
-          "allow": "65600",
-          "deny": "3072"
-        },
-        {
           "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
+        },
+        {
+          "id": "402953924614815745",
+          "type": 0,
+          "allow": "65600",
+          "deny": "3072"
         },
         {
           "id": "1547320116944044032",
@@ -5111,7 +5121,7 @@
           "attachments": [
             {
               "name": "20f10324-5cf4-44ce-ba67-9e633c83ba7c.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320163475660885/1554099980191531018/20f10324-5cf4-44ce-ba67-9e633c83ba7c.png?ex=6b08c7a5&is=6b077625&hm=8427c40b3da3433d64097b3a1aefe2448a7034423328e443c3d1811da85975fb&"
+              "url": "https://cdn.discordapp.com/attachments/1547320163475660885/1554099980191531018/20f10324-5cf4-44ce-ba67-9e633c83ba7c.png?ex=6b120225&is=6b10b0a5&hm=fe2113bf7d4befd82121cec62f00751be9e25885b424ded70288cc23255f0f35&"
             }
           ]
         }
@@ -5131,16 +5141,16 @@
           "deny": "0"
         },
         {
-          "id": "402953924614815745",
-          "type": 0,
-          "allow": "65600",
-          "deny": "3072"
-        },
-        {
           "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
+        },
+        {
+          "id": "402953924614815745",
+          "type": 0,
+          "allow": "65600",
+          "deny": "3072"
         },
         {
           "id": "1547320116944044032",
@@ -5203,7 +5213,7 @@
           "attachments": [
             {
               "name": "ChatGPT_Image_24_sept._2026_11_18_10.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320165371215922/1556072778946322512/ChatGPT_Image_24_sept._2026_11_18_10.png?backend=b2&ex=6b08b4b4&is=6b076334&hm=a877eeb6ae9da8296a943b143a49fb11245e0443321a501cad1160161aa19216&"
+              "url": "https://cdn.discordapp.com/attachments/1547320165371215922/1556072778946322512/ChatGPT_Image_24_sept._2026_11_18_10.png?backend=b2&ex=6b11ef34&is=6b109db4&hm=b5ae13a65455da937e5b3433df17a1544f7665a9c0db0f509b4f112a84232584&"
             }
           ]
         }
@@ -5223,16 +5233,16 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
-          "type": 0,
-          "allow": "68672",
-          "deny": "0"
-        },
-        {
           "id": "402953924614815745",
           "type": 0,
           "allow": "65600",
           "deny": "3072"
+        },
+        {
+          "id": "1547320084567953459",
+          "type": 0,
+          "allow": "68672",
+          "deny": "0"
         },
         {
           "id": "1547320116944044032",
@@ -5262,16 +5272,16 @@
           "deny": "0"
         },
         {
-          "id": "402953924614815745",
-          "type": 0,
-          "allow": "65600",
-          "deny": "3072"
-        },
-        {
           "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
+        },
+        {
+          "id": "402953924614815745",
+          "type": 0,
+          "allow": "65600",
+          "deny": "3072"
         },
         {
           "id": "1547320116944044032",
@@ -5300,7 +5310,7 @@
           "attachments": [
             {
               "name": "mclar.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547583147447951360/mclar.png?ex=6b08249f&is=6b06d31f&hm=6384eaab028f1080388df90e7472dd8d1a2ba456a7d022f2cec69b7cf5cbf7d1&"
+              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547583147447951360/mclar.png?ex=6b115f1f&is=6b100d9f&hm=e3d44e183deb0ab3e45dbbf0fce3052169fdc404409e7c86952e2eaee17a6242&"
             }
           ]
         },
@@ -5318,39 +5328,39 @@
           "attachments": [
             {
               "name": "GLE_COUPE.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582302341570580/GLE_COUPE.png?ex=6b0823d5&is=6b06d255&hm=be9e7e625257da019bd15dce98ed7118ba3135f1b57255c5727b2e0f0b7c27b8&"
+              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582302341570580/GLE_COUPE.png?ex=6b115e55&is=6b100cd5&hm=1ccc3e8a01df7894a5ec1187cfc0353c07187585a6e428de1286fe2874df6732&"
             },
             {
               "name": "bugatti.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582303038087279/bugatti.png?ex=6b0823d5&is=6b06d255&hm=5442fa6c488f3e58e0d189665289bad68596201c32e44df91108e0c854c773ed&"
+              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582303038087279/bugatti.png?ex=6b115e55&is=6b100cd5&hm=a3831caac41e77bd81e3c1961dd0484d866bd50cdb4bf67f53ad76072ed4c2c6&"
             },
             {
               "name": "x6.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582303532879932/x6.png?ex=6b0823d5&is=6b06d255&hm=b3b5388c141b5fb80ea88c4604013ccc18247cdc90ad69b78cc30e44604f5b91&"
+              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582303532879932/x6.png?ex=6b115e55&is=6b100cd5&hm=92637150afa5ba21e5cafc366752a4948860b4712f23f0a355e07f27a8d0ecc8&"
             },
             {
               "name": "Mclaren2.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582304141049876/Mclaren2.png?ex=6b0823d5&is=6b06d255&hm=1338c8f274fe7debce638fb0f487d8d37bcbcd15e630e4f14db14e0cfc2c9ed8&"
+              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582304141049876/Mclaren2.png?ex=6b115e55&is=6b100cd5&hm=014f9c69eea50fa9a21c2d3eb96717d719017d044b00d40f95dd3d8d3a2c4bae&"
             },
             {
               "name": "mcla.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582304782917632/mcla.png?ex=6b0823d6&is=6b06d256&hm=0ba832e94ce7bdca25bc1d25fb1e87299bb0567860594e069515514a231cf253&"
+              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582304782917632/mcla.png?ex=6b115e56&is=6b100cd6&hm=5d537c04a43c212f97204ec6f97dfe8c0429f9c06a5901d01d554884697d2425&"
             },
             {
               "name": "kawasaki.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582305374179510/kawasaki.png?ex=6b0823d6&is=6b06d256&hm=21edbec2a2b3aef20d68f8703e2f5e1161e64f606e4087c59d35cc6921aca854&"
+              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582305374179510/kawasaki.png?ex=6b115e56&is=6b100cd6&hm=6aeca65d7f8e5a59afb751861a3008c903def04f1c54e950cf160e5dcc7893ca&"
             },
             {
               "name": "lamb.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582305990738010/lamb.png?ex=6b0823d6&is=6b06d256&hm=d6ac2ec4953ac458570e34f266e5970598f6ca9671d362df742e904845a761af&"
+              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582305990738010/lamb.png?ex=6b115e56&is=6b100cd6&hm=55b3a5809596f214f3f20faf9c7d714b38a13fbb4135a08faea7a624ae33c3bb&"
             },
             {
               "name": "porsche2.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582306376753214/porsche2.png?ex=6b0823d6&is=6b06d256&hm=188bab2ccb519a95f837905703f30f63813927e903b47200704a312fcb825b88&"
+              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582306376753214/porsche2.png?ex=6b115e56&is=6b100cd6&hm=fe7e3e109176e22e237b77c1907689e83848262faee537ebbeb2714b3e8b8659&"
             },
             {
               "name": "Maybach.jpg",
-              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582306900775042/Maybach.jpg?ex=6b0823d6&is=6b06d256&hm=7e33dbca8ab77045c3037667573fc1c7546ac4ccc0751538ffde83fdb20c9a3e&"
+              "url": "https://cdn.discordapp.com/attachments/1547320167774814238/1547582306900775042/Maybach.jpg?ex=6b115e56&is=6b100cd6&hm=35f7ec670ddfddcec5cc2ce01b2eb922eb5de0fd2e2335f58394cda45cd8a0d9&"
             }
           ]
         }
@@ -5409,16 +5419,16 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
-          "type": 0,
-          "allow": "68672",
-          "deny": "0"
-        },
-        {
           "id": "402953924614815745",
           "type": 0,
           "allow": "65600",
           "deny": "3072"
+        },
+        {
+          "id": "1547320084567953459",
+          "type": 0,
+          "allow": "68672",
+          "deny": "0"
         },
         {
           "id": "1547320116944044032",
@@ -5530,6 +5540,12 @@
           "deny": "0"
         },
         {
+          "id": "1547320084567953459",
+          "type": 0,
+          "allow": "68672",
+          "deny": "0"
+        },
+        {
           "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
@@ -5540,12 +5556,6 @@
           "type": 0,
           "allow": "65600",
           "deny": "3072"
-        },
-        {
-          "id": "1547320084567953459",
-          "type": 0,
-          "allow": "68672",
-          "deny": "0"
         },
         {
           "id": "1547320116944044032",
@@ -5587,13 +5597,13 @@
           "deny": "3072"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -5632,16 +5642,16 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
-          "type": 0,
-          "allow": "68672",
-          "deny": "0"
-        },
-        {
           "id": "402953924614815745",
           "type": 0,
           "allow": "65600",
           "deny": "3072"
+        },
+        {
+          "id": "1547320084567953459",
+          "type": 0,
+          "allow": "68672",
+          "deny": "0"
         },
         {
           "id": "1547320116944044032",
@@ -5671,10 +5681,10 @@
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "402953924614815745",
           "type": 0,
-          "allow": "68672",
-          "deny": "0"
+          "allow": "65600",
+          "deny": "3072"
         },
         {
           "id": "1547320084567953459",
@@ -5683,10 +5693,10 @@
           "deny": "0"
         },
         {
-          "id": "402953924614815745",
+          "id": "1547320085956403313",
           "type": 0,
-          "allow": "65600",
-          "deny": "3072"
+          "allow": "68672",
+          "deny": "0"
         },
         {
           "id": "1547320116944044032",
@@ -5821,7 +5831,7 @@
           "attachments": [
             {
               "name": "Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg",
-              "url": "https://cdn.discordapp.com/attachments/1547320189991915613/1556073760799326278/Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg?backend=b2&ex=6b08b59f&is=6b07641f&hm=82a640d98f9182042010e8bb88c1235b27d67111225888498c33906bec6be9db&"
+              "url": "https://cdn.discordapp.com/attachments/1547320189991915613/1556073760799326278/Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg?backend=b2&ex=6b11f01f&is=6b109e9f&hm=66127bcbbe9756ab516cb93288282bff7722e9dae27469fa76b13e902a67e3c3&"
             }
           ]
         }
@@ -5877,10 +5887,10 @@
           "deny": "0"
         },
         {
-          "id": "1547320103723470991",
+          "id": "402953924614815745",
           "type": 0,
-          "allow": "68672",
-          "deny": "0"
+          "allow": "0",
+          "deny": "3072"
         },
         {
           "id": "1552042027884089344",
@@ -5889,10 +5899,10 @@
           "deny": "0"
         },
         {
-          "id": "402953924614815745",
+          "id": "1547320103723470991",
           "type": 0,
-          "allow": "0",
-          "deny": "3072"
+          "allow": "68672",
+          "deny": "0"
         },
         {
           "id": "1547320116944044032",
@@ -5934,7 +5944,7 @@
           "attachments": [
             {
               "name": "Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg",
-              "url": "https://cdn.discordapp.com/attachments/1547320192739319920/1551329736469385408/Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg?ex=6b0896e7&is=6b074567&hm=ad46ffcede3040630838bd495c477ab46b67fbf16f1389eec8ba9af0159782da&"
+              "url": "https://cdn.discordapp.com/attachments/1547320192739319920/1551329736469385408/Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg?ex=6b11d167&is=6b107fe7&hm=fd5926c880ad4a6431b3604cc974c0ef7d1b0f0bb458e7716e0cc97cb7243686&"
             }
           ]
         }
@@ -5993,7 +6003,7 @@
           "attachments": [
             {
               "name": "Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg",
-              "url": "https://cdn.discordapp.com/attachments/1547320194446401548/1551331079011573820/Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg?ex=6b089827&is=6b0746a7&hm=a653b713f88306bb116a4e13c3fe4f78b497d1a75ece12aab6b595a1805ed195&"
+              "url": "https://cdn.discordapp.com/attachments/1547320194446401548/1551331079011573820/Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg?ex=6b11d2a7&is=6b108127&hm=2655e56b400dda511161b047120cd8db2882d9b56ebadb8669652128df1d0791&"
             }
           ]
         }
@@ -6128,7 +6138,7 @@
           "attachments": [
             {
               "name": "Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg",
-              "url": "https://cdn.discordapp.com/attachments/1547320201329250385/1551332320026431560/Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg?ex=6b08994f&is=6b0747cf&hm=bb93b8828bb7af885901619e940b7ee57ef8cc19ca8c7a948f9842815b7f9986&"
+              "url": "https://cdn.discordapp.com/attachments/1547320201329250385/1551332320026431560/Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg?ex=6b11d3cf&is=6b10824f&hm=50d1d29c475bee37d5f41757c53ac1df3fbda882bdf052f9fafeba7fd85fbf2e&"
             }
           ]
         }
@@ -6187,7 +6197,7 @@
           "attachments": [
             {
               "name": "Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg",
-              "url": "https://cdn.discordapp.com/attachments/1547320202985738332/1551332371931070575/Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg?ex=6b08995b&is=6b0747db&hm=3493d0df1a797d5c4c5db4bca6284c1b5af9f6220d4d19e26863f51c61034865&"
+              "url": "https://cdn.discordapp.com/attachments/1547320202985738332/1551332371931070575/Gemini_Generated_Image_nv8ivmnv8ivmnv8i.jpg?ex=6b11d3db&is=6b10825b&hm=ab9265214166568c6604d7e4d78edbbbfd57d8f026d8239971c21f9b6d0b3b83&"
             }
           ]
         }
@@ -6249,15 +6259,15 @@
           "deny": "2098176"
         },
         {
-          "id": "1547320093950869574",
-          "type": 0,
-          "allow": "3146752",
-          "deny": "0"
-        },
-        {
           "id": "1547320116944044032",
           "type": 0,
           "allow": "1049600",
+          "deny": "0"
+        },
+        {
+          "id": "1547320093950869574",
+          "type": 0,
+          "allow": "3146752",
           "deny": "0"
         }
       ],
@@ -6336,13 +6346,13 @@
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
@@ -6378,16 +6388,16 @@
           "deny": "1049600"
         },
         {
-          "id": "1547320093950869574",
-          "type": 0,
-          "allow": "3146752",
-          "deny": "0"
-        },
-        {
           "id": "1547320116944044032",
           "type": 0,
           "allow": "1024",
           "deny": "1048576"
+        },
+        {
+          "id": "1547320093950869574",
+          "type": 0,
+          "allow": "3146752",
+          "deny": "0"
         }
       ],
       "topic": null,
@@ -6411,13 +6421,13 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
@@ -6453,16 +6463,16 @@
           "deny": "1049600"
         },
         {
-          "id": "1547320093950869574",
-          "type": 0,
-          "allow": "3146752",
-          "deny": "0"
-        },
-        {
           "id": "1547320116944044032",
           "type": 0,
           "allow": "1024",
           "deny": "1048576"
+        },
+        {
+          "id": "1547320093950869574",
+          "type": 0,
+          "allow": "3146752",
+          "deny": "0"
         }
       ],
       "topic": null,
@@ -6486,13 +6496,13 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
@@ -6528,16 +6538,16 @@
           "deny": "1049600"
         },
         {
-          "id": "1547320093950869574",
-          "type": 0,
-          "allow": "3146752",
-          "deny": "0"
-        },
-        {
           "id": "1547320116944044032",
           "type": 0,
           "allow": "1024",
           "deny": "1048576"
+        },
+        {
+          "id": "1547320093950869574",
+          "type": 0,
+          "allow": "3146752",
+          "deny": "0"
         }
       ],
       "topic": null,
@@ -6603,16 +6613,16 @@
           "deny": "1049600"
         },
         {
-          "id": "1547320093950869574",
-          "type": 0,
-          "allow": "3146752",
-          "deny": "0"
-        },
-        {
           "id": "1547320116944044032",
           "type": 0,
           "allow": "1024",
           "deny": "1048576"
+        },
+        {
+          "id": "1547320093950869574",
+          "type": 0,
+          "allow": "3146752",
+          "deny": "0"
         }
       ],
       "topic": null,
@@ -6684,16 +6694,16 @@
           "deny": "3146752"
         },
         {
-          "id": "1547320093950869574",
-          "type": 0,
-          "allow": "3146752",
-          "deny": "0"
-        },
-        {
           "id": "1547320116944044032",
           "type": 0,
           "allow": "1024",
           "deny": "1048576"
+        },
+        {
+          "id": "1547320093950869574",
+          "type": 0,
+          "allow": "3146752",
+          "deny": "0"
         }
       ],
       "topic": null,
@@ -6717,13 +6727,13 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
@@ -6765,16 +6775,16 @@
           "deny": "3146752"
         },
         {
-          "id": "1547320116944044032",
-          "type": 0,
-          "allow": "1024",
-          "deny": "1048576"
-        },
-        {
           "id": "1547320093950869574",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
+        },
+        {
+          "id": "1547320116944044032",
+          "type": 0,
+          "allow": "1024",
+          "deny": "1048576"
         }
       ],
       "topic": null,
@@ -7555,7 +7565,7 @@
           "attachments": [
             {
               "name": "image.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320222120280124/1556621453540200538/image.png?backend=b2&ex=6b08b973&is=6b0767f3&hm=ff252f0068596d83112d790a7e3ad148635da0cb8e29da1e71aa078610ef41e0&"
+              "url": "https://cdn.discordapp.com/attachments/1547320222120280124/1556621453540200538/image.png?backend=b2&ex=6b11f3f3&is=6b10a273&hm=6759b38d1d21d7f69979c4d2a7d29b6da62893d53fb7d6daa43f5a5cb9aa4ad8&"
             }
           ]
         },
@@ -7586,7 +7596,7 @@
           "attachments": [
             {
               "name": "ChatGPT_Image_Sep_27_2026_03_17_15_PM.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320222120280124/1553772982441213992/ChatGPT_Image_Sep_27_2026_03_17_15_PM.png?ex=6b083fda&is=6b06ee5a&hm=0306ac7d32da8a44017371b49d785eb1c36b00f08a25e2c8ac147bb43ad89772&"
+              "url": "https://cdn.discordapp.com/attachments/1547320222120280124/1553772982441213992/ChatGPT_Image_Sep_27_2026_03_17_15_PM.png?ex=6b117a5a&is=6b1028da&hm=5a07635df7c18e005fee93a7c0859ca6cd8b0008f5dd98e9d9f0249cc2a33961&"
             }
           ]
         }
@@ -7645,7 +7655,7 @@
           "attachments": [
             {
               "name": "Picsart_26-10-15_14-03-25-851.jpg",
-              "url": "https://cdn.discordapp.com/attachments/1547320223621709875/1560303068350914641/Picsart_26-10-15_14-03-25-851.jpg?ex=6b084678&is=6b06f4f8&hm=18559cd9aef87ab24b17c7eff4773b67605c9114c7893c401de947105afa4d61&"
+              "url": "https://cdn.discordapp.com/attachments/1547320223621709875/1560303068350914641/Picsart_26-10-15_14-03-25-851.jpg?ex=6b1180f8&is=6b102f78&hm=2dcd7f8ae58f2b6c08ed92c17222e0f70082933e1c8ce59c1af8da2fa72cf655&"
             }
           ]
         },
@@ -7689,7 +7699,7 @@
           "attachments": [
             {
               "name": "Enzu.png",
-              "url": "https://cdn.discordapp.com/attachments/1547320223621709875/1552239797802762320/Enzu.png?ex=6b089ab7&is=6b074937&hm=d8778156179ced0d812eae19b37e24804016c53e0ba7c24ce8ee72ac53e9460e&"
+              "url": "https://cdn.discordapp.com/attachments/1547320223621709875/1552239797802762320/Enzu.png?ex=6b11d537&is=6b1083b7&hm=cfce748d57334e638386ae8ee8b975c7b2cce7e7db30e40bf60158058ba321dd&"
             }
           ]
         }
@@ -8535,7 +8545,7 @@
           "attachments": [
             {
               "name": "ScreenRecording_09-28-2026_01-31-32_1.mov",
-              "url": "https://cdn.discordapp.com/attachments/1547320224825479239/1553912513475772436/ScreenRecording_09-28-2026_01-31-32_1.mov?ex=6b08c1cd&is=6b07704d&hm=54bffd20baab386adbd4e0a62fd953ab2fbcd04d6fbfd6b57f93d7872246e795&"
+              "url": "https://cdn.discordapp.com/attachments/1547320224825479239/1553912513475772436/ScreenRecording_09-28-2026_01-31-32_1.mov?ex=6b11fc4d&is=6b10aacd&hm=a7ac0dc09ed57be2d84238323b322fc134dcabc5098ce9ee43208f5d280a5a24&"
             }
           ]
         }
@@ -8749,7 +8759,13 @@
       "position": 0,
       "permissionOverwrites": [
         {
-          "id": "1547320096911786085",
+          "id": "1547320089856966836",
+          "type": 0,
+          "allow": "68672",
+          "deny": "0"
+        },
+        {
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -8761,19 +8777,13 @@
           "deny": "0"
         },
         {
-          "id": "1547320089856966836",
-          "type": 0,
-          "allow": "68672",
-          "deny": "0"
-        },
-        {
           "id": "1547320088364056576",
           "type": 0,
           "allow": "68672",
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320096911786085",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -8830,7 +8840,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320096911786085",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -8842,7 +8852,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320096911786085",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -8956,7 +8966,13 @@
       "position": 3,
       "permissionOverwrites": [
         {
-          "id": "1547320096911786085",
+          "id": "1547320089856966836",
+          "type": 0,
+          "allow": "68672",
+          "deny": "0"
+        },
+        {
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -8968,19 +8984,13 @@
           "deny": "0"
         },
         {
-          "id": "1547320089856966836",
-          "type": 0,
-          "allow": "68672",
-          "deny": "0"
-        },
-        {
           "id": "1547320088364056576",
           "type": 0,
           "allow": "68672",
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320096911786085",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -9031,7 +9041,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -9049,7 +9059,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -9094,19 +9104,19 @@
       "position": 0,
       "permissionOverwrites": [
         {
-          "id": "1547320089856966836",
-          "type": 0,
-          "allow": "1048576",
-          "deny": "0"
-        },
-        {
-          "id": "1547320085956403313",
+          "id": "1547320096911786085",
           "type": 0,
           "allow": "1048576",
           "deny": "0"
         },
         {
           "id": "1547320084567953459",
+          "type": 0,
+          "allow": "1048576",
+          "deny": "0"
+        },
+        {
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "1048576",
           "deny": "0"
@@ -9124,7 +9134,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320096911786085",
+          "id": "1547320089856966836",
           "type": 0,
           "allow": "1048576",
           "deny": "0"
@@ -9148,15 +9158,15 @@
           "deny": "1049600"
         },
         {
-          "id": "1547320116944044032",
-          "type": 0,
-          "allow": "1024",
-          "deny": "0"
-        },
-        {
           "id": "1547320093950869574",
           "type": 0,
           "allow": "1048576",
+          "deny": "0"
+        },
+        {
+          "id": "1547320116944044032",
+          "type": 0,
+          "allow": "1024",
           "deny": "0"
         }
       ],
@@ -9634,16 +9644,16 @@
       "position": 0,
       "permissionOverwrites": [
         {
-          "id": "1547320103723470991",
-          "type": 0,
-          "allow": "275146345472",
-          "deny": "0"
-        },
-        {
           "id": "402953924614815745",
           "type": 0,
           "allow": "65600",
           "deny": "3072"
+        },
+        {
+          "id": "1547320103723470991",
+          "type": 0,
+          "allow": "275146345472",
+          "deny": "0"
         },
         {
           "id": "1547320116944044032",
@@ -9712,16 +9722,16 @@
       "position": 2,
       "permissionOverwrites": [
         {
-          "id": "402953924614815745",
-          "type": 0,
-          "allow": "65600",
-          "deny": "3072"
-        },
-        {
           "id": "1547320103723470991",
           "type": 0,
           "allow": "68672",
           "deny": "0"
+        },
+        {
+          "id": "402953924614815745",
+          "type": 0,
+          "allow": "65600",
+          "deny": "3072"
         },
         {
           "id": "1552042085023088761",
@@ -9751,16 +9761,16 @@
       "position": 3,
       "permissionOverwrites": [
         {
-          "id": "402953924614815745",
-          "type": 0,
-          "allow": "65600",
-          "deny": "3072"
-        },
-        {
           "id": "1547320103723470991",
           "type": 0,
           "allow": "68672",
           "deny": "0"
+        },
+        {
+          "id": "402953924614815745",
+          "type": 0,
+          "allow": "65600",
+          "deny": "3072"
         },
         {
           "id": "1552042085023088761",
@@ -9889,16 +9899,16 @@
       "position": 1,
       "permissionOverwrites": [
         {
-          "id": "402953924614815745",
-          "type": 0,
-          "allow": "0",
-          "deny": "3146752"
-        },
-        {
           "id": "1547320103723470991",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
+        },
+        {
+          "id": "402953924614815745",
+          "type": 0,
+          "allow": "0",
+          "deny": "3146752"
         },
         {
           "id": "1552042085023088761",
@@ -9934,7 +9944,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "66560",
           "deny": "0"
@@ -9946,7 +9956,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "66560",
           "deny": "0"
@@ -10003,13 +10013,13 @@
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -10027,7 +10037,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320108706177107",
+          "id": "1547320110266585178",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -10039,7 +10049,7 @@
           "deny": "1024"
         },
         {
-          "id": "1547320110266585178",
+          "id": "1547320108706177107",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -10066,10 +10076,10 @@
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320111600500878",
           "type": 0,
-          "allow": "68672",
-          "deny": "0"
+          "allow": "66560",
+          "deny": "2048"
         },
         {
           "id": "1547320084567953459",
@@ -10078,10 +10088,10 @@
           "deny": "0"
         },
         {
-          "id": "1547320111600500878",
+          "id": "1547320085956403313",
           "type": 0,
-          "allow": "66560",
-          "deny": "2048"
+          "allow": "68672",
+          "deny": "0"
         },
         {
           "id": "1547320081019572247",
@@ -10090,7 +10100,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320108706177107",
+          "id": "1547320110266585178",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -10102,7 +10112,7 @@
           "deny": "1024"
         },
         {
-          "id": "1547320110266585178",
+          "id": "1547320108706177107",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -10174,16 +10184,16 @@
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
-          "type": 0,
-          "allow": "68672",
-          "deny": "0"
-        },
-        {
           "id": "1547320111600500878",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
+        },
+        {
+          "id": "1547320085956403313",
+          "type": 0,
+          "allow": "68672",
+          "deny": "0"
         },
         {
           "id": "1547320084567953459",
@@ -10204,7 +10214,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320110266585178",
+          "id": "1547320108706177107",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -10216,7 +10226,7 @@
           "deny": "1024"
         },
         {
-          "id": "1547320108706177107",
+          "id": "1547320110266585178",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -10243,16 +10253,16 @@
           "deny": "0"
         },
         {
-          "id": "1547320111600500878",
-          "type": 0,
-          "allow": "66560",
-          "deny": "2048"
-        },
-        {
           "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
+        },
+        {
+          "id": "1547320111600500878",
+          "type": 0,
+          "allow": "66560",
+          "deny": "2048"
         },
         {
           "id": "1547320085956403313",
@@ -10312,13 +10322,13 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -10381,12 +10391,6 @@
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
-          "type": 0,
-          "allow": "68672",
-          "deny": "0"
-        },
-        {
           "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
@@ -10397,6 +10401,12 @@
           "type": 0,
           "allow": "0",
           "deny": "1024"
+        },
+        {
+          "id": "1547320085956403313",
+          "type": 0,
+          "allow": "68672",
+          "deny": "0"
         }
       ],
       "topic": null,
@@ -10420,12 +10430,6 @@
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
-          "type": 0,
-          "allow": "68672",
-          "deny": "0"
-        },
-        {
           "id": "1547320111600500878",
           "type": 0,
           "allow": "66560",
@@ -10433,6 +10437,12 @@
         },
         {
           "id": "1547320084567953459",
+          "type": 0,
+          "allow": "68672",
+          "deny": "0"
+        },
+        {
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -10450,7 +10460,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320110266585178",
+          "id": "1547320108706177107",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -10462,7 +10472,7 @@
           "deny": "1024"
         },
         {
-          "id": "1547320108706177107",
+          "id": "1547320110266585178",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -10489,13 +10499,13 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -10552,6 +10562,12 @@
           "deny": "0"
         },
         {
+          "id": "1547320084567953459",
+          "type": 0,
+          "allow": "68672",
+          "deny": "0"
+        },
+        {
           "id": "1547320111600500878",
           "type": 0,
           "allow": "66560",
@@ -10559,12 +10575,6 @@
         },
         {
           "id": "1547320085956403313",
-          "type": 0,
-          "allow": "68672",
-          "deny": "0"
-        },
-        {
-          "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -10621,10 +10631,10 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320111600500878",
           "type": 0,
-          "allow": "68672",
-          "deny": "0"
+          "allow": "66560",
+          "deny": "2048"
         },
         {
           "id": "1547320085956403313",
@@ -10633,10 +10643,10 @@
           "deny": "0"
         },
         {
-          "id": "1547320111600500878",
+          "id": "1547320084567953459",
           "type": 0,
-          "allow": "66560",
-          "deny": "2048"
+          "allow": "68672",
+          "deny": "0"
         },
         {
           "id": "1547320087193583646",
@@ -10651,7 +10661,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320110266585178",
+          "id": "1547320108706177107",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -10663,7 +10673,7 @@
           "deny": "1024"
         },
         {
-          "id": "1547320108706177107",
+          "id": "1547320110266585178",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -10690,12 +10700,6 @@
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
-          "type": 0,
-          "allow": "68672",
-          "deny": "0"
-        },
-        {
           "id": "1547320111600500878",
           "type": 0,
           "allow": "66560",
@@ -10703,6 +10707,12 @@
         },
         {
           "id": "1547320085956403313",
+          "type": 0,
+          "allow": "68672",
+          "deny": "0"
+        },
+        {
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
@@ -10759,10 +10769,10 @@
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320111600500878",
           "type": 0,
-          "allow": "68672",
-          "deny": "0"
+          "allow": "66560",
+          "deny": "2048"
         },
         {
           "id": "1547320084567953459",
@@ -10771,10 +10781,10 @@
           "deny": "0"
         },
         {
-          "id": "1547320111600500878",
+          "id": "1547320085956403313",
           "type": 0,
-          "allow": "66560",
-          "deny": "2048"
+          "allow": "68672",
+          "deny": "0"
         },
         {
           "id": "1547320087193583646",
@@ -10789,7 +10799,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320110266585178",
+          "id": "1547320108706177107",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -10801,7 +10811,7 @@
           "deny": "1024"
         },
         {
-          "id": "1547320108706177107",
+          "id": "1547320110266585178",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -10828,16 +10838,16 @@
           "deny": "0"
         },
         {
-          "id": "1547320111600500878",
-          "type": 0,
-          "allow": "66560",
-          "deny": "2048"
-        },
-        {
           "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
           "deny": "0"
+        },
+        {
+          "id": "1547320111600500878",
+          "type": 0,
+          "allow": "66560",
+          "deny": "2048"
         },
         {
           "id": "1547320085956403313",
@@ -10897,16 +10907,16 @@
           "deny": "0"
         },
         {
-          "id": "1547320111600500878",
-          "type": 0,
-          "allow": "66560",
-          "deny": "2048"
-        },
-        {
           "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
           "deny": "0"
+        },
+        {
+          "id": "1547320111600500878",
+          "type": 0,
+          "allow": "66560",
+          "deny": "2048"
         },
         {
           "id": "1547320084567953459",
@@ -10927,7 +10937,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320110266585178",
+          "id": "1547320108706177107",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -10939,7 +10949,7 @@
           "deny": "1024"
         },
         {
-          "id": "1547320108706177107",
+          "id": "1547320110266585178",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -10966,12 +10976,6 @@
           "deny": "0"
         },
         {
-          "id": "1547320111600500878",
-          "type": 0,
-          "allow": "66560",
-          "deny": "2048"
-        },
-        {
           "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
@@ -10982,6 +10986,12 @@
           "type": 0,
           "allow": "68672",
           "deny": "0"
+        },
+        {
+          "id": "1547320111600500878",
+          "type": 0,
+          "allow": "66560",
+          "deny": "2048"
         },
         {
           "id": "1547320087193583646",
@@ -10996,7 +11006,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320108706177107",
+          "id": "1547320110266585178",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -11008,7 +11018,7 @@
           "deny": "1024"
         },
         {
-          "id": "1547320110266585178",
+          "id": "1547320108706177107",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -11035,6 +11045,12 @@
           "deny": "0"
         },
         {
+          "id": "1547320111600500878",
+          "type": 0,
+          "allow": "66560",
+          "deny": "2048"
+        },
+        {
           "id": "1547320085956403313",
           "type": 0,
           "allow": "68672",
@@ -11045,12 +11061,6 @@
           "type": 0,
           "allow": "68672",
           "deny": "0"
-        },
-        {
-          "id": "1547320111600500878",
-          "type": 0,
-          "allow": "66560",
-          "deny": "2048"
         },
         {
           "id": "1547320087193583646",
@@ -11065,7 +11075,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320108706177107",
+          "id": "1547320110266585178",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -11077,7 +11087,7 @@
           "deny": "1024"
         },
         {
-          "id": "1547320110266585178",
+          "id": "1547320108706177107",
           "type": 0,
           "allow": "66560",
           "deny": "2048"
@@ -11104,6 +11114,12 @@
           "deny": "0"
         },
         {
+          "id": "1547320085956403313",
+          "type": 0,
+          "allow": "68672",
+          "deny": "0"
+        },
+        {
           "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
@@ -11114,12 +11130,6 @@
           "type": 0,
           "allow": "1024",
           "deny": "2048"
-        },
-        {
-          "id": "1547320085956403313",
-          "type": 0,
-          "allow": "68672",
-          "deny": "0"
         },
         {
           "id": "1547320087193583646",
@@ -11134,7 +11144,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320110266585178",
+          "id": "1547320108706177107",
           "type": 0,
           "allow": "1024",
           "deny": "2048"
@@ -11146,7 +11156,7 @@
           "deny": "1024"
         },
         {
-          "id": "1547320108706177107",
+          "id": "1547320110266585178",
           "type": 0,
           "allow": "1024",
           "deny": "2048"
@@ -11173,15 +11183,15 @@
           "deny": "2048"
         },
         {
-          "id": "1547320085956403313",
-          "type": 0,
-          "allow": "68608",
-          "deny": "0"
-        },
-        {
           "id": "1547320084567953459",
           "type": 0,
           "allow": "68672",
+          "deny": "0"
+        },
+        {
+          "id": "1547320085956403313",
+          "type": 0,
+          "allow": "68608",
           "deny": "0"
         },
         {
@@ -11316,7 +11326,7 @@
           "attachments": [
             {
               "name": "Screenshot_20261003_142210_Chrome.jpg",
-              "url": "https://cdn.discordapp.com/attachments/1552059091571052594/1555902826910064721/Screenshot_20261003_142210_Chrome.jpg?backend=b2&ex=6b08bf2d&is=6b076dad&hm=446d33b02494cda193ccfc12fb69c9d8923de649a2f6fc1ba1a61041f1e403c1&"
+              "url": "https://cdn.discordapp.com/attachments/1552059091571052594/1555902826910064721/Screenshot_20261003_142210_Chrome.jpg?backend=b2&ex=6b11f9ad&is=6b10a82d&hm=5d7285ee142a2542579aa08a1cdd132bb1c60b8f9b9f19b40ed42a6b960fcd39&"
             }
           ]
         },
@@ -11334,7 +11344,7 @@
           "attachments": [
             {
               "name": "images.png",
-              "url": "https://cdn.discordapp.com/attachments/1552059091571052594/1555902570168590417/images.png?backend=b2&ex=6b08bef0&is=6b076d70&hm=f16e5640b33f8a3cd42c62d2f66cab0d717a0c21e31d9a5a275925a454d0420e&"
+              "url": "https://cdn.discordapp.com/attachments/1552059091571052594/1555902570168590417/images.png?backend=b2&ex=6b11f970&is=6b10a7f0&hm=29bc386c4a625ad9aef801d16d70c211848fb87845356fd76cb3b45fcddcf7fa&"
             }
           ]
         }
@@ -11354,13 +11364,13 @@
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
@@ -11459,7 +11469,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320108706177107",
+          "id": "1547320110266585178",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
@@ -11477,7 +11487,7 @@
           "deny": "0"
         },
         {
-          "id": "1547320110266585178",
+          "id": "1547320108706177107",
           "type": 0,
           "allow": "3146752",
           "deny": "0"
@@ -11510,13 +11520,13 @@
           "deny": "0"
         },
         {
-          "id": "1547320085956403313",
+          "id": "1547320084567953459",
           "type": 0,
           "allow": "20971536",
           "deny": "0"
         },
         {
-          "id": "1547320084567953459",
+          "id": "1547320085956403313",
           "type": 0,
           "allow": "20971536",
           "deny": "0"
@@ -11971,7 +11981,7 @@
       "userLimit": null,
       "messages": [
         {
-          "id": "1573748287817646271",
+          "id": "1577370724568408238",
           "author": {
             "id": "530082442967646230",
             "tag": "Giveaway Boat#2911",
@@ -11979,17 +11989,30 @@
           },
           "content": "",
           "pinned": false,
+          "createdAt": "2026-12-01T17:08:06.868Z",
+          "embeds": [],
+          "attachments": []
+        },
+        {
+          "id": "1573748287817646271",
+          "author": {
+            "id": "530082442967646230",
+            "tag": "Giveaway Boat#2911",
+            "bot": true
+          },
+          "content": "🎊 **GIVEAWAY ENDED** 🎊",
+          "pinned": false,
           "createdAt": "2026-11-21T17:13:50.645Z",
           "embeds": [
             {
               "type": "rich",
               "title": "1x CD-Key GTA6",
-              "description": "Click 🎉 button to enter!\nWinners: **1**\nEnds: <t:1796144880:R> ([Timer](https://giveaway.boats/giveaways/1573748287817646271))\n\nMust have the role: <@&1547320116944044032>\n\nNeeds at least **150** participants or it gets canceled!",
-              "color": 3377860,
-              "timestamp": "2026-12-01T17:08:00+00:00",
+              "description": "Canceled as only **9** of the **150** needed participants entered!",
+              "color": 15746887,
+              "timestamp": "2026-12-01T17:08:00.626000+00:00",
               "image": {
-                "url": "https://cdn.discordapp.com/attachments/1573744614089949296/1573748442658906252/image.png?ex=6b0868f3&is=6b071773&hm=016a1293f5f997a74f7cb72b09e08c0e71e3076fd4955793167834e54077199e&",
-                "proxy_url": "https://media.discordapp.net/attachments/1573744614089949296/1573748442658906252/image.png?ex=6b0868f3&is=6b071773&hm=016a1293f5f997a74f7cb72b09e08c0e71e3076fd4955793167834e54077199e&",
+                "url": "https://cdn.discordapp.com/attachments/1573744614089949296/1573748442658906252/image.png?ex=6b11a373&is=6b1051f3&hm=814e60746455af6de1a37c4b18f907c3094e1101712df63f67478da98c6a258d&",
+                "proxy_url": "https://media.discordapp.net/attachments/1573744614089949296/1573748442658906252/image.png?ex=6b11a373&is=6b1051f3&hm=814e60746455af6de1a37c4b18f907c3094e1101712df63f67478da98c6a258d&",
                 "width": 1672,
                 "height": 941,
                 "content_type": "image/png",
@@ -11997,8 +12020,8 @@
                 "placeholder_version": 1
               },
               "thumbnail": {
-                "url": "https://cdn.discordapp.com/attachments/1573744614089949296/1573748443598291044/thumbnail.png?ex=6b0868f3&is=6b071773&hm=a0ed16dade94756308aff27401c86a360edf10ad0f70dc1e56f039427d1737f1&",
-                "proxy_url": "https://media.discordapp.net/attachments/1573744614089949296/1573748443598291044/thumbnail.png?ex=6b0868f3&is=6b071773&hm=a0ed16dade94756308aff27401c86a360edf10ad0f70dc1e56f039427d1737f1&",
+                "url": "https://cdn.discordapp.com/attachments/1573744614089949296/1573748443598291044/thumbnail.png?ex=6b11a373&is=6b1051f3&hm=855b6b6cd4edbdcf662a5ee7d9bc42fb972a9863716fee682f3e8d1ef3c34844&",
+                "proxy_url": "https://media.discordapp.net/attachments/1573744614089949296/1573748443598291044/thumbnail.png?ex=6b11a373&is=6b1051f3&hm=855b6b6cd4edbdcf662a5ee7d9bc42fb972a9863716fee682f3e8d1ef3c34844&",
                 "width": 1672,
                 "height": 941,
                 "content_type": "image/png",
@@ -12006,123 +12029,9 @@
                 "placeholder_version": 1
               },
               "footer": {
-                "text": "Ends at"
+                "text": "Ended at"
               },
               "content_scan_version": 4
-            }
-          ],
-          "attachments": []
-        }
-      ]
-    },
-    {
-      "id": "1574448008140030032",
-      "name": "ticket-rraull1337",
-      "type": 0,
-      "parentId": "1547320196082176090",
-      "position": 3,
-      "permissionOverwrites": [
-        {
-          "id": "1547320081019572247",
-          "type": 0,
-          "allow": "3072",
-          "deny": "0"
-        },
-        {
-          "id": "1547320085956403313",
-          "type": 0,
-          "allow": "3072",
-          "deny": "0"
-        },
-        {
-          "id": "1547320084567953459",
-          "type": 0,
-          "allow": "3072",
-          "deny": "0"
-        },
-        {
-          "id": "402953924614815745",
-          "type": 0,
-          "allow": "0",
-          "deny": "1024"
-        }
-      ],
-      "topic": null,
-      "nsfw": false,
-      "rateLimitPerUser": 0,
-      "bitrate": null,
-      "userLimit": null,
-      "messages": [
-        {
-          "id": "1574522818446495764",
-          "author": {
-            "id": "337353465426739200",
-            "tag": "claudiuadrian94",
-            "bot": false
-          },
-          "content": "Salutare! Am atașat logo mai sus. Daca ai nevoie de ceva mai complex imi poti spune exact ce ai nevoie,dimensiuni si rezolvam.",
-          "pinned": false,
-          "createdAt": "2026-11-23T20:31:33.137Z",
-          "embeds": [],
-          "attachments": [
-            {
-              "name": "logoVIBE_4.rar",
-              "url": "https://cdn.discordapp.com/attachments/1574448008140030032/1574522817821675582/logoVIBE_4.rar?ex=6b089724&is=6b0745a4&hm=97bc9bb4a0d3420b006fa2eaa55dc11d267f4eb8cc77c3c91fd66c072b53f9a8&"
-            }
-          ]
-        },
-        {
-          "id": "1574521999592525824",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "✋ Solicitarea a fost preluată de <@337353465426739200>.",
-          "pinned": false,
-          "createdAt": "2026-11-23T20:28:17.907Z",
-          "embeds": [],
-          "attachments": []
-        },
-        {
-          "id": "1574448013806669904",
-          "author": {
-            "id": "1547311022191153162",
-            "tag": "Vibe_Agent#8152",
-            "bot": true
-          },
-          "content": "<@1426827549425668127>",
-          "pinned": false,
-          "createdAt": "2026-11-23T15:34:18.321Z",
-          "embeds": [
-            {
-              "type": "rich",
-              "title": "🎫 Ticket Suport — rraull1337.",
-              "color": 5763719,
-              "timestamp": "2026-11-23T15:34:17.184000+00:00",
-              "fields": [
-                {
-                  "name": "Solicitant",
-                  "value": "<@1426827549425668127>",
-                  "inline": true
-                },
-                {
-                  "name": "Tip Solicitare",
-                  "value": "❓ Intrebare",
-                  "inline": true
-                },
-                {
-                  "name": "Motiv",
-                  "value": "salut aveti banner fivem/overlay tiktok live ?",
-                  "inline": false
-                },
-                {
-                  "name": "📷 Fișiere / Poze",
-                  "value": "Te rugăm să încarci direct în acest canal cele **3 poze/dovezi** necesare pentru procesarea solicitării.",
-                  "inline": false
-                }
-              ],
-              "content_scan_version": 0
             }
           ],
           "attachments": []

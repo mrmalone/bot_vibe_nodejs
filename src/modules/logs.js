@@ -43,15 +43,16 @@ async function send(guild, data) {
   if (!config.channels.serverLogs) return;
   const ch = guild.channels.cache.get(config.channels.serverLogs);
   if (!ch?.isTextBased()) return;
-  await ch.send({ 
-    embeds: [
-      new EmbedBuilder()
-        .setColor(data.color || 0x5865F2)
-        .setTitle(data.title)
-        .setDescription(data.description || "")
-        .setTimestamp()
-    ] 
-  }).catch(() => {});
+  const embed = new EmbedBuilder()
+    .setColor(data.color || 0x5865F2)
+    .setTitle(data.title)
+    .setDescription(data.description || "")
+    .setTimestamp();
+
+  if (data.fields?.length) embed.addFields(data.fields);
+  if (data.thumbnail) embed.setThumbnail(data.thumbnail);
+
+  await ch.send({ embeds: [embed] }).catch(() => {});
 }
 
 async function messageDelete(message) {
@@ -156,6 +157,46 @@ async function voiceUpdate(oldS, newS) {
   return;
 }
 
+function auditRoleIds(entry, key) {
+  const change = entry.changes.find(item => item.key === key);
+  const roles = change?.new ?? change?.old;
+  if (!Array.isArray(roles)) return [];
+  return roles.map(role => typeof role === "string" ? role : role?.id).filter(Boolean);
+}
+
+function sameIds(first, second) {
+  return first.length === second.length && first.every(id => second.includes(id));
+}
+
+async function roleChangeActor(guild, memberId, added, removed) {
+  const unknown = "Necunoscut (fără intrare de audit identificabilă; posibil onboarding Discord)";
+  const auditLogs = await guild.fetchAuditLogs({
+    limit: 10,
+    type: AuditLogEvent.MemberRoleUpdate
+  }).catch(err => {
+    console.error("[Logs] Eroare la verificarea autorului modificării rolurilor:", err.message);
+    return null;
+  });
+
+  if (!auditLogs) return unknown;
+
+  const addedIds = [...added.keys()];
+  const removedIds = [...removed.keys()];
+  const entry = [...auditLogs.entries.values()].find(item => {
+    const age = Date.now() - item.createdTimestamp;
+    if (item.target?.id !== memberId || age < -5000 || age > 60_000) return false;
+    const auditAddedIds = auditRoleIds(item, "$add");
+    const auditRemovedIds = auditRoleIds(item, "$remove");
+    return (auditAddedIds.length || auditRemovedIds.length)
+      && sameIds(auditAddedIds, addedIds)
+      && sameIds(auditRemovedIds, removedIds);
+  });
+
+  if (entry?.executor) return entry.executor.toString();
+  if (entry) return "Discord (proces automat / onboarding)";
+  return unknown;
+}
+
 async function memberUpdate(oldM, newM) {
   if (config.logs.nicknames && oldM.nickname !== newM.nickname) {
     const oldNick = oldM.nickname || oldM.user.username;
@@ -174,10 +215,19 @@ async function memberUpdate(oldM, newM) {
     if (added.size || removed.size) {
       const addedText = added.size ? added.map(r => r.toString()).join(", ") : "—";
       const removedText = removed.size ? removed.map(r => r.toString()).join(", ") : "—";
+      const actor = await roleChangeActor(newM.guild, newM.id, added, removed);
+      const color = added.size && removed.size ? 0x5865F2 : added.size ? 0x57F287 : 0xED4245;
 
       await send(newM.guild, { 
-        title: "🎭 Roluri modificate", 
-        description: userLink(newM.id, newM.user.tag || newM.user.username) + "\n**Adăugate:** " + addedText + "\n**Eliminate:** " + removedText 
+        title: "🎭 Modificare roluri",
+        description: newM.user.toString() + "\n`" + newM.id + "`",
+        fields: [
+          { name: "🟢 Roluri acordate", value: addedText, inline: true },
+          { name: "🔴 Roluri retrase", value: removedText, inline: true },
+          { name: "🛠️ Modificat de", value: actor }
+        ],
+        color,
+        thumbnail: newM.user.displayAvatarURL()
       });
     }
   }
